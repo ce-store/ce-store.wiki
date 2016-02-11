@@ -81,6 +81,24 @@ You now have the Medicine model loaded into the CE Store.
 
 ## Exploring the model
 
-Click `Concepts` in the Model Operations box. You should see a list of all the concepts loaded into the model.
+Click `Concepts` in the Model Operations box. You should see a list of all the concepts that have been loaded into the model.
 
 ![Concepts](http://ce-store.github.io/i/concepts.png)
+
+Scroll down and find `person`.  
+Click `person`.
+
+The Object pane on the right should be filled out with information about the `person` concept.
+
+![Concept Details](http://ce-store.github.io/i/concept_details.png)
+
+You can see the concept name, parent and children concepts, and properties. We will come back to parent and children concepts.
+
+Now go back to the list of concepts. Click the `(9)` next to `person`.  
+The `(9)` means there are 9 instances of the concept `person`.  
+
+The Working Area in the middle should now be filled with a table showing the instances of `person`.
+
+![Instances](http://ce-store.github.io/i/instances.png)
+
+You can see that `Bill` and `John` are listed.
