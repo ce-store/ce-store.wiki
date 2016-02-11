@@ -40,7 +40,7 @@ There is a person named Bill that
 Now we have two instances of the concept `person`: `John` and `Bill`.
 
 `John` and `Bill` are instance names.  
-`is the parent of` is a property.
+`is the parent of` is a property.  
 `John` is the property value.
 
 When the model is built, the CE Store recognises that `John` is an instance and creates a link between the two instances using the property `is the parent of`.
