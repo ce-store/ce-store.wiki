@@ -58,3 +58,23 @@ Open the Engineering Panel at `<SERVER>/ce-store/ui`.
 The CE Store comes with a sample set of CE sentences to build a model about medical data and populate the store with instances of the concepts in the model.
 
 The available sentence sets are shown in the Model Operations box on the left panel. Under `Basic Sentence Sets` click `Medicine` to build this model.
+
+Building a new model will remove any previous models in the CE Store. You will see a notification: 
+
+```
+This will empty the contents of the CE store and all current data will be lost.  Are you sure?
+```
+ 
+Click `Yes`. 
+
+Once the model has been build you should receive another notification:
+
+```
+Result of CE sentence loading:
+   15 commands executed
+   471 valid sentences
+```
+
+Click `OK`.
+
+You now have the Medicine model loaded into the CE Store.
