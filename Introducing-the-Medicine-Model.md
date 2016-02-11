@@ -116,8 +116,8 @@ Here is an explanation of that table:
 |                        |               | Description   |
 | ---------------------- | ------------- | ------------- |
 | name                   | `Bill`        | Instance name |
-| direct concepts        | * `person`    | Concept names - an instance can have multiple concepts |
-| inherited concepts     | * `thing`     | Parents of concept names - concepts are hierarchical and can inherit properties from their parents |
+| direct concepts        | <ul><li>`person`</li></ul> | List of concept names - an instance can have multiple concepts |
+| inherited concepts     | <ul><li>`thing`</li></ul>  | Parents of the concept names - concepts are hierarchical and can inherit properties from their parents |
 | age                    | 80            | Property and value |
 | social security number | pqr678        | Property and value |
 | is the parent of       | `John`        | Property and value |
