@@ -25,6 +25,26 @@ There is a person named Bill that
 
 Now we know `Bill` has `80` as his `age`. `age` is the property name and `80` is the property value.
 
+The medicine sentence set contains a series of sentences just like our example. When this gets loaded into the CE Store links are formed between sentences to build the model. This will become clear as our example continues.
+
+Instead of using a number as the property value, we can also use other instances.
+
+```
+There is a person named John.
+
+There is a person named Bill that 
+  has '80' as age and
+  is the parent of 'John'.
+```
+
+Now we have two instances of the concept person, `John` and `Bill`.
+
+`John` and `Bill` are instance names.  
+`is the parent of` is a property.
+`John` is the property value.
+
+When the model is built, the CE Store recognises that `John` is an instance and creates a link between the two instances using the property `is the parent of`.
+
 ## Building the model
 
 Open the Engineering Panel at `<SERVER>/ce-store/ui`.
