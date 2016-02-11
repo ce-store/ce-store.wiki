@@ -131,6 +131,8 @@ Try clicking through some of the links to explore the model.
 
 ## Adding to the model
 
+### Facts
+
 Now we're going to add to the model by writing CE sentences. Adding sentences through the Engineering Panel will not write CE to file, so if we reload the Medicine model after adding sentences they will ***not*** be persisted. However it is a good way of testing CE sentences are correct before copying them into your files.
 
 Either click `Use CE` in the instance of `Bill` or click `Add CE` in the model operations panel.
@@ -138,7 +140,9 @@ Either click `Use CE` in the instance of `Bill` or click `Add CE` in the model o
 Enter the sentence:
 
 ```
-the person Bill is a patient and suffers from the cancer c1.
+the person Bill 
+  is a patient and 
+  suffers from the cancer c1.
 ```
 
 Click `Save CE sentence(s)`. The resulting popup should say that 1 valid sentence has been added to the model.  
@@ -148,3 +152,114 @@ Bill should now have a new direct concept `patient` and property `suffers from` 
 
 This sort of sentence is called a **fact**.  
 You can continue to add facts to the model this way, or find the [facts file](https://github.com/ce-store/ce-store/blob/master/WebContent/ce/medicine/facts/med_scenario.ce) relating to the model and write your new facts in there. After adding new facts to the facts file you will have to reload the medicine model in the Engineering Panel to load the updates.
+
+We can also add a new instance through writing a similar fact sentence:
+
+```
+there is a person named Ben.
+```
+
+Add this through the `Add CE` panel and refresh the list of `person` instances to ensure it's been added into the model.
+
+There are a few rules to follow when writing sentences. The rules for new instance fact sentences are:
+
+* The sentence must begin with `there is` followed by a prefix (`a` or `an`).
+* The concept name should already exist in the model.
+* The concept name should be followed by `named`.
+* If the new instance name has any spaces in it should be surrounded by single quotes (`'`).
+* The sentence should end with a full stop.
+
+For extending existing facts:
+
+* The sentence should begin with `the <CONCEPT> <INSTANCE_NAME>` where the concept and instance already exist.
+* New sub-sentences should start on a new line for readability.
+* Join sub-sentences with `and`.
+* Add new concepts with `is a <CONCEPT>`.
+* Properties should follow the format defined in the concept ([see below](https://github.com/ce-store/ce-store/wiki/Introducing-the-Medicine-Model/_edit#conceptualise)).
+
+### Conceptualise
+
+To extend the model to include new concepts you need to write a **conceptualise** sentence.
+
+In the `Add CE` section of the model operations panel add this sentence:
+
+```
+conceptualise a ~ visitor ~ V.
+```
+
+This will create a new concept `visitor`. You can view this in the concepts panel by clicking refresh at the top of the list.
+
+There are a few rules to follow when writing a conceptualise sentence:
+
+* The sentence must begin with `conceptualise` followed by a prefix (either `a` or `an`).
+* The new concept name must be surrounded by tildes (`~`) so that the CE Store knows which part of the sentence to use as the new names.  
+* The new concept name must be followed by a value (`V`). This signifies the instance name when writing a fact sentence.
+* The sentence must end with a full stop (`.`).
+
+This is the minimum required to create a new concept. However on its own it's not very useful, lets try adding some more elements:
+
+```
+conceptualise a ~ visitor ~ V that
+  is a person and
+  has the value G as ~ gift ~ and
+  ~ visits ~ the person P.
+```
+
+This will extend the `visitor` concept to be a child concept of `person`, have the property `gift` with a generic value, and have the property `visits` which takes an instance of `person` as its value.
+
+This sentence shows the two ways of defining properties on a new concept.
+
+A few more rules for extending conceptualise sentences:
+
+* The first line should be followed by `that`.
+* Any following sub-sentences should be joined using `and`.
+* New sub-sentences should be added on new lines for readability.
+* Define parents concepts using `is a` or `is an` followed by the parent concept.
+
+Property rules:
+
+* Properties that shouldn't link to other instances should use the keyword `value` instead of a concept name `<CONCEPT>`.
+* Define a static property using `has the <CONCEPT> <P> as ~ <PROPERTY> ~`. Remember to surround the property name with tildes (`~`).
+* Define an active property with `~ <PROPERTY> ~ the <CONCEPT> <P>`.
+
+### Add a new visitor
+
+Now we have extended the model, lets have `Ben` visit `Bill`.
+
+Try entering this into the `Add CE` panel:
+
+```
+the person Ben
+  is a visitor and
+  has the value 'Balloons' as gift and
+  visits the person Bill.
+```
+
+You should see the validation text change to `CE is invalid!`.
+
+This is because the `person` concept **does not** have properties `gift` and `visits`.
+
+Instead lets try:
+
+```
+the visitor Ben
+  has the value 'Balloons' as gift and
+  visits the person Bill.
+```
+
+It works!  
+This is interpreted as the following two sentences combined:
+
+```
+the person Ben
+  is a visitor.
+
+the visitor Ben
+  has the value 'Balloons' as gift and
+  visits the person Bill.
+```
+
+So what's going on?  
+The CE Store will recognise that `Ben` is already an instance of `person` in the store. So by writing `the visitor Ben...` it assumes that Ben is **also** a `visitor` concept. Therefore the properties `gift` and `visits` can be added to `Ben`.
+
+If we wanted a new person to visit Bill we could have replaced the first line with `there is a visitor named <NAME>` to define a new instance. The rest of the sentence would remain the same. As `visitor` is a child concept of `person`, the new instance would inherit all the potential properties from `person` without specifically defining it.
