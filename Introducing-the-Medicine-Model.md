@@ -109,7 +109,7 @@ You can see that `Bill` and `John` from the earlier example are listed.
 
 Clicking on `Bill` in the working area will bring up details about `Bill` in the object pane on the right.
 
-![Bill](http://ce-store.github.io/i/bill.png)
+<img src="http://ce-store.github.io/i/bill.png" width="80">
 
 Here is an explanation of that table:
 
