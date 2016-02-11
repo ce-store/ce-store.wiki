@@ -5,21 +5,22 @@
 
 ## What is a model?
 
-A model contains all the information about the data loaded into the CE Store. It consists of **concepts** and **instances**.
+A model contains all the information about the data loaded into the CE Store. It consists of **sentences** which contain **concepts** and **instances**.
 
-A **concept** defines a type of instance and an **instance** is a single occurrence of that concept. Lets take an example:
+A **sentence** always ends with a full stop.  
+A **concept** defines a type of instance and an **instance** is a single occurrence of that concept. Lets take an example **sentence**:
 
 ```
-There is a person named Bill.
+there is a person named Bill.
 ```
 
 `person` is a concept name. You can have multiple instances of a concept.  
 `Bill` is an instance name. There can only be one `Bill`.
 
-A concept can have multiple properties. These are properties that can be available on any instances of the concept. Extending our example:
+A concept can have multiple properties. These are properties that can be available on any instances of the concept. Extending our sentence:
 
 ```
-There is a person named Bill that 
+there is a person named Bill that 
   has '80' as age.
 ```
 
@@ -30,9 +31,9 @@ The medicine sentence set contains a series of sentences just like our example. 
 Instead of using a number as the property value, we can also use other instances.
 
 ```
-There is a person named John.
+there is a person named John.
 
-There is a person named Bill that 
+there is a person named Bill that 
   has '80' as age and
   is the parent of 'John'.
 ```
