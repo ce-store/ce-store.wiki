@@ -78,3 +78,9 @@ Result of CE sentence loading:
 Click `OK`.
 
 You now have the Medicine model loaded into the CE Store.
+
+## Exploring the model
+
+Click `Concepts` in the Model Operations box. You should see a list of all the concepts loaded into the model.
+
+![Concepts](http://ce-store.github.io/i/concepts.png)
