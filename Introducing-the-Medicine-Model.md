@@ -57,7 +57,7 @@ Open the Engineering Panel at `<SERVER>/ce-store/ui`.
 
 The CE Store comes with a sample set of CE sentences to build a model about medical data and populate the store with instances of the concepts in the model.
 
-The available sentence sets are shown in the Model Operations box on the left panel. Under `Basic Sentence Sets` click `Medicine` to build this model. This loads all CE sentences from the [Medicine directory](https://github.com/ce-store/ce-store/tree/master/WebContent/ce/medicine) using a [loading file](https://github.com/ce-store/ce-store/blob/master/WebContent/ce/medicine/cmd/med_load.cecmd).
+The available sentence sets are shown in the Model Operations box on the left panel. Under `Basic Sentence Sets` click `Medicine` to build this model. This loads all CE sentences from the [medicine directory](https://github.com/ce-store/ce-store/tree/master/WebContent/ce/medicine) using a [loading file](https://github.com/ce-store/ce-store/blob/master/WebContent/ce/medicine/cmd/med_load.cecmd).
 
 Building a new model will remove any previous models in the CE Store. You will see a notification: 
 
@@ -147,4 +147,4 @@ Click `Bill` to refresh his details in the object pane on the right.
 Bill should now have a new direct concept `patient` and property `suffers from` linking to value `c1`.
 
 This sort of sentence is called a **fact**.  
-You can continue to add facts to the model this way, or find the [facts file](https://github.com/ce-store/ce-store/blob/master/WebContent/ce/medicine/facts/med_scenario.ce) relating to the model and write your new facts in there.
+You can continue to add facts to the model this way, or find the [facts file](https://github.com/ce-store/ce-store/blob/master/WebContent/ce/medicine/facts/med_scenario.ce) relating to the model and write your new facts in there. After adding new facts to the facts file you will have to reload the medicine model in the Engineering Panel to load the updates.
