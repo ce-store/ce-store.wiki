@@ -5,7 +5,7 @@
 
 ## What is a model?
 
-A model contains all the information about the data loaded into the CE Store. It is build from **sentences** which contain **concepts** and **instances**.
+A model contains all the information about the data loaded into the CE Store. It is built from **sentences** which contain **concepts** and **instances**.
 
 A **sentence** always ends with a full stop.  
 A **concept** defines a type of instance.  
