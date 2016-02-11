@@ -38,7 +38,7 @@ there is a person named John.
 
 there is a person named Bill that 
   has '80' as age and
-  is the parent of 'John'.
+  is the parent of John.
 ```
 
 Now we have two instances of the concept `person`: `John` and `Bill`.
