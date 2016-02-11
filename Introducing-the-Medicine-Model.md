@@ -57,7 +57,7 @@ Open the Engineering Panel at `<SERVER>/ce-store/ui`.
 
 The CE Store comes with a sample set of CE sentences to build a model about medical data and populate the store with instances of the concepts in the model.
 
-The available sentence sets are shown in the Model Operations box on the left panel. Under `Basic Sentence Sets` click `Medicine` to build this model.
+The available sentence sets are shown in the Model Operations box on the left panel. Under `Basic Sentence Sets` click `Medicine` to build this model. This loads all CE sentences from the [Medicine directory](https://github.com/ce-store/ce-store/tree/master/WebContent/ce/medicine) using a [loading file](https://github.com/ce-store/ce-store/blob/master/WebContent/ce/medicine/cmd/med_load.cecmd).
 
 Building a new model will remove any previous models in the CE Store. You will see a notification: 
 
@@ -126,3 +126,25 @@ Here is an explanation of that table:
 | secondary sentences    | `3`           | Links to secondary sentences relating to `Bill`. Secondary sentences will have Bill as a property 
 | all sentences          | `8`           | Links to all sentences relating to `Bill` |  
 | actions                | <ul><li>`Use CE`</li><li>`List references`</li><li>`Show in network`</li></ul> | Actions that can be taken on the instance `Bill`. `Use CE` will allow you to add new CE sentences relating to `Bill`. `List references` will show all instances referring to `Bill` in the working area. `Show in network` will draw a graph of the relationships around `Bill`. |  
+
+Try clicking through some of the links to explore the model.
+
+## Adding to the model
+
+Now we're going to add to the model by writing CE sentences. Adding sentences through the Engineering Panel will not write CE to file, so if we reload the Medicine model after adding sentences they will ***not*** be persisted. However it is a good way of testing CE sentences are correct before copying them into your files.
+
+Either click `Use CE` in the instance of `Bill` or click `Add CE` in the model operations panel.
+
+Enter the sentence:
+
+```
+the person Bill is a patient and suffers from the cancer c1.
+```
+
+Click `Save CE sentence(s)`. The resulting popup should say that 1 valid sentence has been added to the model.  
+Click `Bill` to refresh his details in the object pane on the right.  
+
+Bill should now have a new direct concept `patient` and property `suffers from` linking to value `c1`.
+
+This sort of sentence is called a ***fact***.  
+You can continue to add facts to the model this way, or find the [facts file](https://github.com/ce-store/ce-store/blob/master/WebContent/ce/medicine/facts/med_scenario.ce) relating to the model and write your new facts in there.
