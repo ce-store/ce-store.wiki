@@ -37,7 +37,7 @@ There is a person named Bill that
   is the parent of 'John'.
 ```
 
-Now we have two instances of the concept person, `John` and `Bill`.
+Now we have two instances of the concept `person`: `John` and `Bill`.
 
 `John` and `Bill` are instance names.  
 `is the parent of` is a property.
