@@ -13,7 +13,7 @@ A **concept** defines a type of instance and an **instance** is a single occurre
 There is a person named Bill.
 ```
 
-`person` is a concept name. You can have multiple instances of a concept.
+`person` is a concept name. You can have multiple instances of a concept.  
 `Bill` is an instance name. There can only be one `Bill`.
 
 A concept can have multiple properties. These are properties that can be available on any instances of the concept. Extending our example:
