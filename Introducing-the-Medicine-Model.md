@@ -146,5 +146,5 @@ Click `Bill` to refresh his details in the object pane on the right.
 
 Bill should now have a new direct concept `patient` and property `suffers from` linking to value `c1`.
 
-This sort of sentence is called a ***fact***.  
+This sort of sentence is called a **fact**.  
 You can continue to add facts to the model this way, or find the [facts file](https://github.com/ce-store/ce-store/blob/master/WebContent/ce/medicine/facts/med_scenario.ce) relating to the model and write your new facts in there.
