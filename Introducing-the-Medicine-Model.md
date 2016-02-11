@@ -94,7 +94,7 @@ The object pane on the right should be filled out with information about the `pe
 
 ![Concept Details](http://ce-store.github.io/i/concept_details.png)
 
-You can see the concept name, parent and children concepts, and properties. We will come back to parent and children concepts.
+You can see the concept name, parent and children concepts, and properties. Concepts are hierarchical and can inherit properties from their parents. In this example, every instance of `person` will also be a `thing` and every `man`, `woman` and `patient` will also be a `person` and a `thing`.
 
 Now go back to the list of concepts. Click the `(9)` next to `person`.  
 The `(9)` means there are 9 instances of the concept `person`.  
