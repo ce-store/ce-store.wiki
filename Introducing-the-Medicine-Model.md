@@ -11,7 +11,7 @@ A **sentence** always ends with a full stop.
 A **concept** defines a type of instance.  
 An **instance** is a single occurrence of that concept. 
 
-Lets take an example **sentence**:
+Lets take an example sentence:
 
 ```
 there is a person named Bill.
