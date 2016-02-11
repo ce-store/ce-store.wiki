@@ -8,3 +8,4 @@
 2. Maps and time in the Medicine Model
 3. Queries and rules
 4. The Meta-Model
+5. Building your own model
