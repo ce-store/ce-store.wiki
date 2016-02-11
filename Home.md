@@ -1,6 +1,6 @@
 # Tutorials
 
-* [Introducing the Medicine Model](https://github.com/ce-store/ce-store/wiki/Introducing-the-Medicine-Model)
+1. [Introducing the Medicine Model](https://github.com/ce-store/ce-store/wiki/Introducing-the-Medicine-Model)
   * [What is a model?](https://github.com/ce-store/ce-store/wiki/Introducing-the-Medicine-Model#what-is-a-model)
   * [Building the model](https://github.com/ce-store/ce-store/wiki/Introducing-the-Medicine-Model#building-the-model)
   * [Exploring the model](https://github.com/ce-store/ce-store/wiki/Introducing-the-Medicine-Model#exploring-the-model)
