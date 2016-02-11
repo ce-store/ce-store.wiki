@@ -5,9 +5,9 @@
 
 ## What is a model?
 
-A model contains all the information about the loaded data. It consists of concepts and instances.
+A model contains all the information about the data loaded into the CE Store. It consists of **concepts** and **instances**.
 
-A concept defines a type of instance and an instance is a single occurrence of that concept. Lets take an example:
+A **concept** defines a type of instance and an **instance** is a single occurrence of that concept. Lets take an example:
 
 ```
 There is a person named Bill.
