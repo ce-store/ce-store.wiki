@@ -29,7 +29,7 @@ there is a person named Bill that
 
 Now we know `Bill` has `80` as his `age`. `age` is the property name and `80` is the property value.
 
-The medicine sentence set contains a series of sentences just like our example. When this gets loaded into the CE Store links are formed between sentences to build the model. This will become clear as our example continues.
+The medicine sentence set contains a series of sentences just like our example. When this gets loaded into the CE Store relationships are formed between sentences to build the model. This will become clear as our example continues.
 
 Instead of using a number as the property value, we can also use other instances.
 
@@ -47,7 +47,7 @@ Now we have two instances of the concept `person`: `John` and `Bill`.
 `is the parent of` is a property.  
 `John` is the property value.
 
-When the model is built, the CE Store recognises that `John` is an instance and creates a link between the two instances using the property `is the parent of`.
+When the model is built, the CE Store recognises that `John` is an instance and creates a relationship between the two instances using the property `is the parent of`.
 
 ## Building the model
 
@@ -81,14 +81,16 @@ You now have the Medicine model loaded into the CE Store.
 
 ## Exploring the model
 
-Click `Concepts` in the Model Operations box. You should see a list of all the concepts that have been loaded into the model.
+### The person concept
+
+Click `Concepts` in the model operations box. You should see a list of all the concepts that have been loaded into the model.
 
 ![Concepts](http://ce-store.github.io/i/concepts.png)
 
 Scroll down and find `person`.  
 Click `person`.
 
-The Object pane on the right should be filled out with information about the `person` concept.
+The object pane on the right should be filled out with information about the `person` concept.
 
 ![Concept Details](http://ce-store.github.io/i/concept_details.png)
 
@@ -97,8 +99,30 @@ You can see the concept name, parent and children concepts, and properties. We w
 Now go back to the list of concepts. Click the `(9)` next to `person`.  
 The `(9)` means there are 9 instances of the concept `person`.  
 
-The Working Area in the middle should now be filled with a table showing the instances of `person`.
+The working area in the middle should now be filled with a table showing the instances of `person`.
 
 ![Instances](http://ce-store.github.io/i/instances.png)
 
-You can see that `Bill` and `John` are listed.
+You can see that `Bill` and `John` from the earlier example are listed.
+
+### Bill
+
+Clicking on `Bill` in the working area will bring up details about `Bill` in the object pane on the right.
+
+![Bill](http://ce-store.github.io/i/bill.png)
+
+Here is an explanation of that table:
+
+|                        |               | Description   |
+| ---------------------- | ------------- | ------------- |
+| name                   | `Bill`        | Instance name |
+| direct concepts        | * `person`    | Concept names - an instance can have multiple concepts |
+| inherited concepts     | * `thing`     | Parents of concept names - concepts are hierarchical and can inherit properties from their parents |
+| age                    | 80            | Property and value |
+| social security number | pqr678        | Property and value |
+| is the parent of       | `John`        | Property and value |
+| is closely related to  | <ul><li>`Maggie`</li><li>`John`</li></ul> | Property and value |
+| primary sentences      | `5`           | Links to primary sentences relating to `Bill`. Primary sentences will begin `the person Bill`.  |
+| secondary sentences    | `3`           | Links to secondary sentences relating to `Bill`. Secondary sentences will have Bill as a property 
+| all sentences          | `8`           | Links to all sentences relating to `Bill` |  
+| actions                | <ul><li>`Use CE`</li><li>`List references`</li><li>`Show in network`</li></ul> | Actions that can be taken on the instance `Bill`. `Use CE` will allow you to add new CE sentences relating to `Bill`. `List references` will show all instances referring to `Bill` in the working area. `Show in network` will draw a graph of the relationships around `Bill`. |  
