@@ -116,12 +116,12 @@ Here is an explanation of that table:
 |                        |               | Description   |
 | ---------------------- | ------------- | ------------- |
 | name                   | `Bill`        | Instance name |
-| direct concepts        | <ul><li>`person`</li></ul> | List of concept names - an instance can have multiple concepts |
-| inherited concepts     | <ul><li>`thing`</li></ul>  | Parents of the concept names - concepts are hierarchical and can inherit properties from their parents |
+| direct concepts        | <ul><li>`person`</li></ul> | List of concept names - an instance can have multiple concepts. Links to concept details for `person`. |
+| inherited concepts     | <ul><li>`thing`</li></ul>  | Parents of the concept names - concepts are hierarchical and can inherit properties from their parents. Links to concept details for `thing`. |
 | age                    | 80            | Property and value |
 | social security number | pqr678        | Property and value |
-| is the parent of       | `John`        | Property and value |
-| is closely related to  | <ul><li>`Maggie`</li><li>`John`</li></ul> | Property and value |
+| is the parent of       | `John`        | Property and value. Links to `John` instance |
+| is closely related to  | <ul><li>`Maggie`</li><li>`John`</li></ul> | Property and value. Links to `Maggie` and `John` instances |
 | primary sentences      | `5`           | Links to primary sentences relating to `Bill`. Primary sentences will begin `the person Bill`.  |
 | secondary sentences    | `3`           | Links to secondary sentences relating to `Bill`. Secondary sentences will have Bill as a property 
 | all sentences          | `8`           | Links to all sentences relating to `Bill` |  
