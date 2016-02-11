@@ -109,7 +109,9 @@ You can see that `Bill` and `John` from the earlier example are listed.
 
 Clicking on `Bill` in the working area will bring up details about `Bill` in the object pane on the right.
 
-<img src="http://ce-store.github.io/i/bill.png" width="80">
+<div style="text-align: center;">
+  <img src="http://ce-store.github.io/i/bill.png" width="80">
+<div>
 
 Here is an explanation of that table:
 
