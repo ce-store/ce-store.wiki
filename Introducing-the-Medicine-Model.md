@@ -1,7 +1,7 @@
 ## Prerequisites
 
   * Install the CE Store
-  * Install a server to run it on
+  * Install a server
 
 ## What is a model?
 
