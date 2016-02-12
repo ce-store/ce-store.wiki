@@ -176,7 +176,7 @@ For extending existing facts:
 * New clauses can be started on a new line (for readability).
 * Join clauses with `and`.
 * Add new concepts with `is a <CONCEPT>`.
-* Properties should follow the format defined in the concept ([see below](https://github.com/ce-store/ce-store/wiki/Introducing-the-Medicine-Model/_edit#conceptualise)).
+* Properties should follow the format defined in the concept ([see below](https://github.com/ce-store/ce-store/wiki/Introducing-the-Medicine-Model#conceptualise)).
 * The earlier comments about quotes and full stops apply here too.
 
 ### Conceptualise
