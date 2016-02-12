@@ -166,16 +166,18 @@ There are a few rules to follow when writing sentences. The rules for new instan
 * The sentence must begin with `there is` followed by a prefix (`a` or `an`).
 * The concept name should already exist in the model.
 * The concept name should be followed by `named`.
-* If the new instance name has any spaces in it should be surrounded by single quotes (`'`).
+* If the new instance name has any spaces, dots or quotes in it should be surrounded by single quotes (`'`).
 * The sentence should end with a full stop.
+* If you need to include quotes or backslashes they must be escaped, e.g. `'Tom O\'Connor'`
 
 For extending existing facts:
 
 * The sentence should begin with `the <CONCEPT> <INSTANCE_NAME>` where the concept and instance already exist.
-* New sub-sentences should start on a new line for readability.
-* Join sub-sentences with `and`.
+* New clauses can be started on a new line (for readability).
+* Join clauses with `and`.
 * Add new concepts with `is a <CONCEPT>`.
 * Properties should follow the format defined in the concept ([see below](https://github.com/ce-store/ce-store/wiki/Introducing-the-Medicine-Model/_edit#conceptualise)).
+* The earlier comments about quotes and full stops apply here too.
 
 ### Conceptualise
 
@@ -212,15 +214,16 @@ This sentence shows the two ways of defining properties on a new concept.
 A few more rules for extending conceptualise sentences:
 
 * The first line should be followed by `that`.
-* Any following sub-sentences should be joined using `and`.
-* New sub-sentences should be added on new lines for readability.
+* Any following clauses should be joined using `and`.
+* New clauses can be added on new lines for readability.
 * Define parents concepts using `is a` or `is an` followed by the parent concept.
 
 Property rules:
 
 * Properties that shouldn't link to other instances should use the keyword `value` instead of a concept name `<CONCEPT>`.
-* Define a static property using `has the <CONCEPT> <P> as ~ <PROPERTY> ~`. Remember to surround the property name with tildes (`~`).
-* Define an active property with `~ <PROPERTY> ~ the <CONCEPT> <P>`.
+* Define a noun-driven property using `has the <CONCEPT> <P> as ~ <PROPERTY> ~`.
+* Define a verb-driven property with `~ <PROPERTY> ~ the <CONCEPT> <P>`.
+* Always remember to surround the property name with tildes (`~`).
 
 ### Add a new visitor
 
@@ -231,7 +234,7 @@ Try entering this into the `Add CE` panel:
 ```
 the person Ben
   is a visitor and
-  has the value 'Balloons' as gift and
+  has 'Balloons' as gift and
   visits the person Bill.
 ```
 
@@ -243,7 +246,7 @@ Instead lets try:
 
 ```
 the visitor Ben
-  has the value 'Balloons' as gift and
+  has 'Balloons' as gift and
   visits the person Bill.
 ```
 
@@ -255,7 +258,7 @@ the person Ben
   is a visitor.
 
 the visitor Ben
-  has the value 'Balloons' as gift and
+  has 'Balloons' as gift and
   visits the person Bill.
 ```
 
@@ -263,3 +266,27 @@ So what's going on?
 The CE Store will recognise that `Ben` is already an instance of `person` in the store. So by writing `the visitor Ben...` it assumes that Ben is **also** a `visitor` concept. Therefore the properties `gift` and `visits` can be added to `Ben`.
 
 If we wanted a new person to visit Bill we could have replaced the first line with `there is a visitor named <NAME>` to define a new instance. The rest of the sentence would remain the same. As `visitor` is a child concept of `person`, the new instance would inherit all the potential properties from `person` without specifically defining it.
+
+In your fact sentences you can use as many or few of the properties as you need:
+
+```
+the visitor Ben visits the person Bill.
+the visitor Ben has 'Balloons' as gift.
+```
+
+Is the same as:
+
+```
+the visitor Ben
+  visits the person Bill and
+  has 'Baloons' as gift.
+```
+
+You can also have more than one value for any property:
+
+```
+the visitor Ben
+  visits the person Bill and
+  visits the person Jane and
+  visits the person Joe.
+```
