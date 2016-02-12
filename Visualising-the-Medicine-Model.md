@@ -9,8 +9,8 @@ In the Engineering Panel there are a set of tabs along the top of the working ar
 
 Open up the Engineering Panel to view some examples using the Medicine model.
 
-* [Maps](https://github.com/ce-store/ce-store/wiki#maps)
-* [Timeline](https://github.com/ce-store/ce-store/wiki#timeline)
+* [Maps](https://github.com/ce-store/ce-store/wiki/Visualising-the-Medicine-Model#maps)
+* [Timeline](https://github.com/ce-store/ce-store/wiki/Visualising-the-Medicine-Model#timeline)
 
 ## Maps
 
