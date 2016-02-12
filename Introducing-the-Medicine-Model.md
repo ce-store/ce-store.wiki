@@ -24,7 +24,7 @@ A concept can have multiple properties. These are properties that can be availab
 
 ```
 there is a person named Bill that 
-  has '80' as age.
+  has 80 as age.
 ```
 
 Now we know `Bill` has `80` as his `age`. `age` is the property name and `80` is the property value.
@@ -37,8 +37,8 @@ Instead of using a number as the property value, we can also use other instances
 there is a person named John.
 
 there is a person named Bill that 
-  has '80' as age and
-  is the parent of John.
+  has 80 as age and
+  is the parent of the person John.
 ```
 
 Now we have two instances of the concept `person`: `John` and `Bill`.
