@@ -1,5 +1,5 @@
 ## API
-* [Instances](https://github.com/ce-store/ce-store/wiki/API#instances)``
+* [Instances](https://github.com/ce-store/ce-store/wiki/API#instances)
 
 ## Tutorials
 
