@@ -1,6 +1,10 @@
 ## API
 * [Instances](https://github.com/ce-store/ce-store/wiki/API#instances)
 
+## Hudson
+* [Usage](https://github.com/ce-store/ce-store/wiki/Hudson#usage)
+* [API](https://github.com/ce-store/ce-store/wiki/Hudson#api)
+
 ## Tutorials
 
 1. [Introducing the Medicine Model](https://github.com/ce-store/ce-store/wiki/Introducing-the-Medicine-Model)
