@@ -1,0 +1,85 @@
+# Links
+
+* [New Concept](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-concept)
+* [New Instance](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-instance)
+* [Extending an Instance](https://github.com/ce-store/ce-store/wiki/cheatsheet#extending-an-instance)
+* [Query](https://github.com/ce-store/ce-store/wiki/cheatsheet#query)
+* [Gotchas](https://github.com/ce-store/ce-store/wiki/cheatsheet#gotchas)
+
+## New Concept
+
+```
+conceptualise a[n] ~ <CONCEPT_NAME> ~ <LETTER(S)> that
+  is a <PARENT_CONCEPT> and
+  has the value <LETTER(S)> as ~ <PROPERTY_NAME> ~ and
+  ~ <PROPERTY_NAME> ~ the <CONCEPT_NAME> <LETTER(S)>.
+```
+
+#### Example
+
+```
+conceptualise a ~ man ~ M that
+  is a person and
+  has the value A as ~ age ~ and
+  ~ is the sibling of ~ the person P.
+```
+
+## New Instance
+
+```
+there is a <CONCEPT_NAME> named '<INSTANCE_NAME>' that
+  has [the value] '<PROPERTY_VALUE>' as <PROPERTY_NAME> and
+  <PROPERTY_NAME> the <CONCEPT_NAME> '<PROPERTY_VALUE>'.
+```
+
+#### Example
+
+```
+there is a man named John that
+  has '53' as age and
+  is the sibling of the person Jill.
+```
+
+## Extending an Instance
+
+```
+the <CONCEPT_NAME> '<INSTANCE_NAME>'
+  has the value '<PROPERTY_VALUE>' as <PROPERTY_NAME> and
+  <PROPERTY_NAME> the <CONCEPT_NAME> '<PROPERTY_VALUE>'.
+```
+
+#### Example
+
+```
+the man John
+  has '53' as age and
+  is the sibling of the person Jill.
+```
+
+## Query
+
+```
+[ <QUERY_NAME> ]
+for which <VARIABLES> is it true that 
+  ( there is a <CONCEPT_NAME> named <VARIABLE> ) and
+  ( the <CONCEPT_NAME> <VARIABLE> is a <CONCEPT_NAME> ) and
+  ( the <CONCEPT_NAME> <VARIABLE> <PROPERTY_NAME> the <CONCEPT_NAME> <VARIABLE> )
+.
+```
+
+#### Example
+
+```
+[ Brother ]
+for which V1 and V2 is it true that 
+  ( there is a person named V1 ) and
+  ( the person V1 is a man ) and
+  ( the person V1 is the sibling of the person V2 )
+.
+```
+
+## Gotchas
+
+* Single quotes (`''`) are only needed around `<INSTANCE_NAME>` when the name is **more than one** word, eg. 'John Doe'.
+* `<LETTER(S)>` is just a placeholder. It can use **any** letter and **does not** have to be unique.
+* Query variables can be removed from the first line if you don't want them returned in the results.
