@@ -1,6 +1,13 @@
 ## API
 * [Instances](https://github.com/ce-store/ce-store/wiki/API#instances)
 
+## Cheatsheet
+* [New Concept](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-concept)
+* [New Instance](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-instance)
+* [Extending an Instance](https://github.com/ce-store/ce-store/wiki/cheatsheet#extending-an-instance)
+* [Query](https://github.com/ce-store/ce-store/wiki/cheatsheet#query)
+* [Gotchas](https://github.com/ce-store/ce-store/wiki/cheatsheet#gotchas)
+
 ## Hudson
 * [Usage](https://github.com/ce-store/ce-store/wiki/Hudson#usage)
 * [API](https://github.com/ce-store/ce-store/wiki/Hudson#api)
