@@ -28,4 +28,20 @@ There is a separate UI to allow experimentation with Hudson APIs, as well as a r
 1. If any tests return unexpected responses the cached and live JSON will be logged to the browser console to allow easy comparison.
 
 # API
-Hudson is comprised of a small number of simple APIs.
+Hudson is comprised of a small number of simple APIs:
+* `special/hudson/interpreter`
+* `special/hudson/executor`
+* `special/hudson/answerer`
+* `special/hudson/helper`
+
+## Interpreter
+tbc
+
+## Executor
+tbc
+
+## Answerer
+tbc
+
+## Helper
+tbc
