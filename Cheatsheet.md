@@ -3,7 +3,8 @@
 * [New Concept](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-concept)
 * [New Instance](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-instance)
 * [Extending an Instance](https://github.com/ce-store/ce-store/wiki/cheatsheet#extending-an-instance)
-* [Query](https://github.com/ce-store/ce-store/wiki/cheatsheet#query)
+* [Queries](https://github.com/ce-store/ce-store/wiki/cheatsheet#queries)
+* [Rules](https://github.com/ce-store/ce-store/wiki/cheatsheet#rules)
 * [Gotchas](https://github.com/ce-store/ce-store/wiki/cheatsheet#gotchas)
 
 ## New Concept
@@ -56,7 +57,7 @@ the man John
   is the sibling of the person Jill.
 ```
 
-## Query
+## Queries
 
 ```
 [ <QUERY_NAME> ]
@@ -75,6 +76,29 @@ for which V1 and V2 is it true that
   ( there is a person named V1 ) and
   ( the person V1 is a man ) and
   ( the person V1 is the sibling of the person V2 )
+.
+```
+
+## Rules
+
+```
+[ <RULE_NAME> ]
+if
+  ( the <CONCEPT_NAME> <LETTER(S)> <PROPERTY_NAME> the <CONCEPT_NAME> <LETTER(S)>) [and]
+  ...
+then
+  ( the <CONCEPT_NAME> <LETTER(S)> <PROPERTY_NAME> the <CONCEPT_NAME> <LETTER(S)>) [and]
+  ...
+```
+
+#### Example
+
+```
+[ Associates ]
+if
+  ( the person P1 is the associate of the person P2 )
+then
+  ( the person P2 is the associate of the person P1 )
 .
 ```
 
