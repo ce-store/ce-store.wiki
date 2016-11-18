@@ -8,6 +8,12 @@
 * [Query](https://github.com/ce-store/ce-store/wiki/cheatsheet#query)
 * [Gotchas](https://github.com/ce-store/ce-store/wiki/cheatsheet#gotchas)
 
+## Command Syntax
+* [Reset Store](https://github.com/ce-store/ce-store/wiki/Command-Syntax#reset-store)
+* [Load Sentences](https://github.com/ce-store/ce-store/wiki/Command-Syntax#load-sentences)
+* [Set CE Root](https://github.com/ce-store/ce-store/wiki/Command-Syntax#set-ce-root)
+* [Run Agent](https://github.com/ce-store/ce-store/wiki/Command-Syntax#run-rule-executor-agent)
+
 ## Hudson
 * [Usage](https://github.com/ce-store/ce-store/wiki/Hudson#usage)
 * [API](https://github.com/ce-store/ce-store/wiki/Hudson#api)
