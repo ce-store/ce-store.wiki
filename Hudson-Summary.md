@@ -1,4 +1,3 @@
-# Summary
 Hudson is a simple natural language question answering interface to ce-store, enabling a wide range of natural language questions to be processed against ce-store data.  Hudson processing is split into two fundamental stages: Interpret and Answer.
 
 The ce-store provides a full Interpreter capability and a default Answerer capability, however for most complex integrations it is anticipated that customer answerers will need to be developed in order to provide custom responses (answers) based on generic interpretations from the ce-store interpreter.
