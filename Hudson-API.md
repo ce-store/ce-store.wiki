@@ -26,3 +26,5 @@ The executor API simply concatenates the `interpreter` and `answerer` APIs that 
 
 ## Helper
 This API returns suggested matches within the ce-store for a given natural language text string and is designed to be used as a 'type-ahead' function to propose concepts, properties or instances that are matched within the ce-store as the user types their question text.
+
+[Back to Configuration](https://github.com/ce-store/ce-store/wiki/Hudson-Configuration)
