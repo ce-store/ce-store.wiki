@@ -4,7 +4,7 @@ Must send a String body in the request.
 
 The response from the interpreter is very variable, so here we will break down the different types that can be returned.
 
-### Response: Object
+### response: Object
 ```
 {
   "question": Object          // Information about the question
@@ -12,7 +12,7 @@ The response from the interpreter is very variable, so here we will break down t
 }
 ```
 
-### Question: Object
+### response.question: Object
 
 The `question` object will always return the whole string as `text` and an array of words as `words`.
 
@@ -23,7 +23,7 @@ The `question` object will always return the whole string as `text` and an array
 }
 ```
 
-### Interpretations: Array
+### response.interpretations: Array
 
 Currently this will **always** be an array of **one**.
 ```
@@ -34,7 +34,7 @@ Currently this will **always** be an array of **one**.
 }]
 ```
 
-### Result: Object
+### response.interpretations.result: Object
 
 ```
 {
@@ -44,7 +44,7 @@ Currently this will **always** be an array of **one**.
 }
 ```
 
-### Properties: Array, Instances: Array
+### response.interpretations.result[properties/instances]: Array
 
 These two arrays contain lists of objects describing the entities that match words and phrases from the question. They both have common properties.
 ```
@@ -56,7 +56,7 @@ These two arrays contain lists of objects describing the entities that match wor
 }
 ```
 
-### Specials: Array
+### response.interpretations.result.specials: Array
 
 The `specials` array is more complex than `instances` or `properties`.
 
