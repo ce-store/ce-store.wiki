@@ -33,7 +33,7 @@ The interpretations are comprised of matches within the ce-store against the wor
     ]
   },
   "interpretations": [{
-    "confidence": 100,       // Interpretation confidence, determined by number of words matched
+    "confidence": 100,       // Interpretation confidence (% number of words matched)
     "result": {
       "instances": [{        // Array of words and matching instances
         "phrase": "who",     // Word/phrase that instance matches
