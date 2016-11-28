@@ -52,7 +52,7 @@ These two arrays contain lists of objects describing the entities that match wor
   "phrase": String,          // Matching word or phrase from the question
   "start position": Number,  // Position of the first word of the phrase in the question
   "end position": Number,    // Position of the last word of the phrase in the question
-  "entities": Array          // List of matching instances (in normalised style)
+  "entities": Array          // List of matching instance objects (in normalised style)
 }
 ```
 
@@ -67,7 +67,7 @@ It can take 4 types: `number`, `matched-triple`, `multi-match` and `enumerated c
 ```
 {
   "type": "number",          // Defines this as a number match
-  "phrase": String,          // Matched phrase, should be a String representation of a number
+  "phrase": String,          // String representation of the matched number
   "start position": Number,  // Position of the first part of the phrase in the question
   "end position": Number     // Position of the last part of the phrase in the question
 }
@@ -93,14 +93,14 @@ Matched triples have a `predicate`, `subject instances` and/or `object instances
     "phrase": String,
     "start position": Number,
     "end position": Number,
-    "entities": Array        // List of matching instances (in normalised style)
+    "entities": Array        // List of matching instance objects (in normalised style)
   },
   "subject instances": [
     {
       "phrase": String,
       "start position": Number,
       "end position": Number,
-      "entities": Array      // List of matching instances (in normalised style)
+      "entities": Array      // List of matching instance objects (in normalised style)
     }
   ],
   "object instances": [
@@ -108,7 +108,7 @@ Matched triples have a `predicate`, `subject instances` and/or `object instances
       "phrase": String,
       "start position": Number,
       "end position": Number,
-      "entities": Array      // List of matching instances (in normalised style)
+      "entities": Array      // List of matching instance objects (in normalised style)
     }
   ]
 }
@@ -127,12 +127,34 @@ A multi-match occurs when two or more matched instances are linked by a common i
   "instances": [
     {
       "phrase": String,          // Matched sub-phrase
-      "start position": Number,  // Position of first word of the sub-phrase
-      "end position": Number,    // Position of last word of the sub-phrase
-      "entities": Array          // List of matching instances (in normalised style)
+      "start position": Number,  // Position of the first word of the sub-phrase
+      "end position": Number,    // Position of the last word of the sub-phrase
+      "entities": Array          // List of matching instance objects (in normalised style)
     }
   ],
   "multi-match instance": Object // Common instance linked by the matched instances
+}
+```
+
+#### Enumerated Concept
+
+An enumerated concept occurs when a [number](https://github.com/ce-store/ce-store/wiki/Interpreter-Response-Breakdown#number) and a concept occur in sequence.
+
+```
+{
+  "type": "enumerated-concept",  // Defines this as an enumerated concept
+  "phrase": String,              // Matched phrase
+  "start position": Number,      // Position of the first word of the phrase in the question
+  "end position": Number,        // Position of the last word of the phrase in the question
+  "number": String,              // String representation of the matched number
+  "concepts": [
+    {
+      "phrase": String,          // Matched concept sub-phrase
+      "start position": Number,  // Position of the first word of the sub-phrase
+      "end position": Number,    // Position of the last word of the sub-phrase
+      "entities": Array          // Array of matching concept objects
+    }
+  ]
 }
 ```
 
