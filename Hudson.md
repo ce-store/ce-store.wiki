@@ -5,6 +5,7 @@ The ce-store provides a full Interpreter capability and a default Answerer capab
 
 Hudson is designed to work against any ce-store model regardless of domain, language and size.  Hudson will work without any additional configuration of extisting CE models and data, however additional concepts and some generic instances are required.  Details of these models can be found in [load_core.cecmd](https://github.com/ce-store/ce-store/blob/master/src/main/webapp/hudson/ce/core/cmd/load_core.cecmd).
 
+### Hudson Documentation
 * [Usage](https://github.com/ce-store/ce-store/wiki/Hudson-Usage)
 * [Configuring](https://github.com/ce-store/ce-store/wiki/Hudson-Configuration)
 * [API](https://github.com/ce-store/ce-store/wiki/Hudson-API)
