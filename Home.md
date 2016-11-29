@@ -15,10 +15,11 @@
 * [Run Agent](https://github.com/ce-store/ce-store/wiki/Command-Syntax#run-rule-executor-agent)
 
 ## Hudson
-* [Summary](https://github.com/ce-store/ce-store/wiki/Hudson)
+* [Summary](https://github.com/ce-store/ce-store/wiki/Hudson-Summary)
 * [Usage](https://github.com/ce-store/ce-store/wiki/Hudson-Usage)
 * [Configuration](https://github.com/ce-store/ce-store/wiki/Hudson-Configuration)
 * [API](https://github.com/ce-store/ce-store/wiki/Hudson-API)
+* [Interpreter Response Breakdown](https://github.com/ce-store/ce-store/wiki/Interpreter-Response-Breakdown)
 
 ## Tutorials
 
