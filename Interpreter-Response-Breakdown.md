@@ -77,11 +77,11 @@ It can take 4 types: `number`, `matched-triple`, `multi-match` and `enumerated c
 
 Matched triples have a `predicate`, `subject instances` and/or `object instances`.
 
-* A predicate defines the relationship between two entities, eg. `works for` in `Jane works for IBM`.
+* A **predicate** defines the relationship between two entities, eg. `works for` in `Jane works for IBM`.
 
-* A subject instance defines the subject of the relationship, eg. `Jane` in `Jane works for IBM`.
+* A **subject** instance defines the subject of the relationship, eg. `Jane` in `Jane works for IBM`.
 
-* An object instance defines the object of the relationship, eg. `IBM` in `Jane works for IBM`.
+* An **object** instance defines the object of the relationship, eg. `IBM` in `Jane works for IBM`.
 
 ```
 {
@@ -116,7 +116,7 @@ Matched triples have a `predicate`, `subject instances` and/or `object instances
 
 #### Multi Match
 
-A multi-match occurs when two or more matched instances are linked by a common instance. The common instance **must** be a `multimatch thing` for it to appear in the response.
+A multi-match occurs when two or more matched instances are linked by a **common instance**. The common instance **must** be a `multimatch thing` for it to appear in the response.
 
 ```
 {
@@ -163,7 +163,7 @@ An enumerated concept occurs when a [number](https://github.com/ce-store/ce-stor
 #### **POST** `/special/hudson/interpreter`
 #### Body: `does Jean know anyone with c1`
 
-This is an example from the Medicine model where nothing matches the model apart from the person `Jean` and the cancer `c1`. The question does not match any defined relationships, but the matched instances do have an instance in common. This results in a multimatch.
+This is an example from the Medicine model where nothing matches the model apart from the person `Jean` and the cancer `c1`. The question does not match any defined relationships, but the matched instances do have a **common instance**. This results in a multimatch.
 
 ```
 {
@@ -301,6 +301,161 @@ This is an example from the Medicine model where nothing matches the model apart
               "is the uncle of": "Jean",
               "is closely related to": "Jean"
             }
+          }
+        ]
+      }
+    }
+  ]
+}
+```
+
+# Example matched triple response
+
+#### **POST** `/special/hudson/interpreter`
+#### Body: `what does James suffer from`
+
+This is an example from the Medicine model where the **predicate** `suffers from` and **subject** `James` are matched. This results in a matched triple, implying the desired answer is the **object(s)** that complete the triple.
+
+```
+{
+  "question": {
+    "text": "what does james suffer from",
+    "words": [
+      "what",
+      "does",
+      "james",
+      "suffer",
+      "from"
+    ]
+  },
+  "interpretations": [
+    {
+      "confidence": 80,
+      "explanation": "The word 'does' was not matched",
+      "result": {
+        "properties": [
+          {
+            "phrase": "suffer from",
+            "start position": 3,
+            "end position": 4,
+            "entities": [
+              {
+                "_id": "person:suffers from:disease",
+                "_concept": [
+                  "object property",
+                  "meaning",
+                  "concept",
+                  "relation concept",
+                  "property concept"
+                ],
+                "property name": "suffers from",
+                "domain": "person",
+                "range": "disease",
+                "is expressed by": [
+                  "suffer from",
+                  "suffering from"
+                ]
+              }
+            ]
+          }
+        ],
+        "instances": [
+          {
+            "phrase": "what",
+            "start position": 0,
+            "end position": 0,
+            "entities": [
+              {
+                "_id": "what",
+                "_concept": [
+                  "question word"
+                ]
+              }
+            ]
+          },
+          {
+            "phrase": "james",
+            "start position": 2,
+            "end position": 2,
+            "entities": [
+              {
+                "_id": "James",
+                "_concept": [
+                  "person",
+                  "man",
+                  "multimatch thing"
+                ],
+                "age": "49",
+                "social security number": "def456",
+                "is the brother of": [
+                  "John",
+                  "David"
+                ],
+                "suffers from": "c1",
+                "is the sibling of": "John",
+                "is the uncle of": "Jean",
+                "is closely related to": "Jean"
+              }
+            ]
+          }
+        ],
+        "specials": [
+          {
+            "type": "matched-triple",
+            "phrase": "james suffer from",
+            "start position": 2,
+            "end position": 4,
+            "predicate": {
+              "phrase": "suffer from",
+              "start position": 3,
+              "end position": 4,
+              "entities": [
+                {
+                  "_id": "person:suffers from:disease",
+                  "_concept": [
+                    "object property",
+                    "meaning",
+                    "concept",
+                    "relation concept",
+                    "property concept"
+                  ],
+                  "property name": "suffers from",
+                  "domain": "person",
+                  "range": "disease",
+                  "is expressed by": [
+                    "suffer from",
+                    "suffering from"
+                  ]
+                }
+              ]
+            },
+            "subject instances": [
+              {
+                "phrase": "james",
+                "start position": 2,
+                "end position": 2,
+                "entities": [
+                  {
+                    "_id": "James",
+                    "_concept": [
+                      "person",
+                      "man",
+                      "multimatch thing"
+                    ],
+                    "age": "49",
+                    "social security number": "def456",
+                    "is the brother of": [
+                      "John",
+                      "David"
+                    ],
+                    "suffers from": "c1",
+                    "is the sibling of": "John",
+                    "is the uncle of": "Jean",
+                    "is closely related to": "Jean"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
