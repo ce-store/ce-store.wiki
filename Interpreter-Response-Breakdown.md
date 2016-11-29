@@ -116,7 +116,7 @@ Matched triples have a `predicate`, `subject instances` and/or `object instances
 
 #### Multi Match
 
-A multi-match occurs when two or more matched instances are linked by a **common instance**. The common instance **must** be a `multimatch thing` for it to appear in the response.
+A multi match occurs when two or more matched instances are linked by a **common instance**. The common instance **must** be a `multimatch thing` for it to appear in the response.
 
 ```
 {
