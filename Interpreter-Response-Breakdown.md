@@ -44,9 +44,9 @@ Currently this will **always** be an array of **one**.
 }
 ```
 
-### response.interpretations.result[properties/instances]: Array
+### response.interpretations.result[properties/instances/concepts]: Array
 
-These two arrays contain lists of objects describing the entities that match words and phrases from the question. They both have common properties.
+These three arrays contain lists of objects describing the entities that match words and phrases from the question. They both have common properties.
 ```
 {
   "phrase": String,          // Matching word or phrase from the question
