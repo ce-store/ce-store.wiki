@@ -34,3 +34,12 @@
 3. Queries and rules
 4. The Meta-Model
 5. Building your own model
+
+## Other CE Projects
+
+* [Controlled English Editor](ce-editor.mybluemix.net)
+  * Tutorials 
+  * Writing CE in the browser
+* [Code Mirror Editor](code-mirror.mybluemix.net)
+  * Autocompletion and syntax highlighting for CE
+  * Available as a [bower component](https://github.com/ce-store/code-mirror)
