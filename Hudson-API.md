@@ -8,15 +8,32 @@ Hudson is comprised of a small number of simple APIs:
 Takes natural language input (the question text) and returns a JSON object that shows the interpretation of that text against the currently loaded ce-store.
 
 The interpretations are comprised of matches within the ce-store against the words or phrases used in the question.  Interpretations are simple or complex:
-* Simple interpretations
-    These occur when words or phrases in the question text are matched to concepts, properties or instances in the ce-store.
-* Special interpretations
-    These are 'higher-level' matches based on a small number of predefined patterns:
-    * Number - simply identifies words or phrases that match to number words (e.g. `one`) or numerics (e.g. 53.2)
-    * Multi Match - occurs when two or more matched instances are linked from a common instance.  For example if (`Fred is married to Jane` and `Fred works for IBM` and the question text states `is anyone married to Jane who works for IBM?` then `Fred` will be returned as a multi-match because `Jane` and `IBM` are also mentioned and `Fred` has a link to both of these).
-    Note that only instances of `multimatch thing` are considered when looking for multimatches.  So in the example above Fred must be declared as a multimatch thing: `the person Fred is a multimatch thing`.
-    * Matched Triple - This occurs when a predicate plus corresponding subject and/or object instance are detected in the simple interpretations.  For example if the model contains a relationship of `person works for company` and the question text contains `who does Fred work for?' then this will create a matched triple since subject=Fred and predicate=works for, implying that the desired answer is the object(s) that would complete the triple.  Likewise if the question text was `who works for IBM?` then a matched triple with predicate=works for and object=IBM will be generated, implying that the desired answer is the subject(s) that would complete the triple.
-    * Enumerated Concept - This occurs when a number (see above) and a concept occur in sequence (e.g. `53 people` or `seven hospitals`)
+
+#### Simple interpretations
+
+These occur when words or phrases in the question text are matched to concepts, properties or instances in the ce-store.
+
+#### Special interpretations
+
+These are 'higher-level' matches based on a small number of predefined patterns:
+* **Number** - simply identifies words or phrases that match to number words (e.g. `one`) or numerics (e.g. 53.2)
+* **Multi Match** - occurs when two or more matched instances are linked from a common instance.  
+
+  For example if
+
+  * `the person James is married to the person Jean` exists in the model
+  * `the person James suffers from the cancer c1` exists in the model
+  * the question text states `does Jean know anyone with c1?` 
+
+  Then
+
+  * `James` will be returned as a multi-match because `Jean` and `c1` are mentioned, and `James` has a link to both.
+
+  Note that only instances of `multimatch thing` are considered when looking for multimatches. So in the example above `James` must be declared as a `multimatch thing`: `the person Fred is a multimatch thing`.
+
+* **Matched Triple** - This occurs when a predicate plus corresponding subject and/or object instance are detected in the simple interpretations.  For example if the model contains a relationship of `person works for company` and the question text contains `who does Fred work for?' then this will create a matched triple since subject=Fred and predicate=works for, implying that the desired answer is the object(s) that would complete the triple.  Likewise if the question text was `who works for IBM?` then a matched triple with predicate=works for and object=IBM will be generated, implying that the desired answer is the subject(s) that would complete the triple.
+
+* **Enumerated Concept** - This occurs when a number (see above) and a concept occur in sequence (e.g. `53 people` or `seven hospitals`)
 
 ### Example Response
 
