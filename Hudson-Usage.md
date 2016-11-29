@@ -18,4 +18,4 @@ There is a separate UI to allow experimentation with Hudson APIs, as well as a r
 1. Click on `execute test questions` to run through the specified tests.  The results are shown in the right hand column.
 1. If any tests return unexpected responses the cached and live JSON will be logged to the browser console to allow easy comparison.
 
-[Back to Summary](https://github.com/ce-store/ce-store/wiki/Hudson) | [Next: Configuration](https://github.com/ce-store/ce-store/wiki/Hudson-Configuration)
+[Back to Summary](https://github.com/ce-store/ce-store/wiki/Hudson-Summary) | [Next: Configuration](https://github.com/ce-store/ce-store/wiki/Hudson-Configuration)
