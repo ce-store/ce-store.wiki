@@ -17,13 +17,13 @@ These occur when words or phrases in the question text are matched to concepts, 
 
 These are 'higher-level' matches based on a small number of predefined patterns:
 * **Number** - simply identifies words or phrases that match to number words (e.g. `one`) or numerics (e.g. 53.2)
-* **Multi Match** - occurs when two or more matched instances are linked from a common instance.  
+* **Multi Match** - occurs when two or more matched instances are linked from a common instance  
 
-  For example if
+  For example, if
 
   * `the person James is married to the person Jean` exists in the model
   * `the person James suffers from the cancer c1` exists in the model
-  * the question text states `does Jean know anyone with c1?` 
+  * The question text states `does Jean know anyone with c1?` 
 
   Then
 
@@ -31,9 +31,20 @@ These are 'higher-level' matches based on a small number of predefined patterns:
 
   Note that only instances of `multimatch thing` are considered when looking for multimatches. So in the example above `James` must be declared as a `multimatch thing`: `the person Fred is a multimatch thing`.
 
-* **Matched Triple** - This occurs when a predicate plus corresponding subject and/or object instance are detected in the simple interpretations.  For example if the model contains a relationship of `person works for company` and the question text contains `who does Fred work for?' then this will create a matched triple since subject=Fred and predicate=works for, implying that the desired answer is the object(s) that would complete the triple.  Likewise if the question text was `who works for IBM?` then a matched triple with predicate=works for and object=IBM will be generated, implying that the desired answer is the subject(s) that would complete the triple.
+* **Matched Triple** - occurs when a **predicate** plus corresponding **subject** and/or **object** instance are detected in the simple interpretations
 
-* **Enumerated Concept** - This occurs when a number (see above) and a concept occur in sequence (e.g. `53 people` or `seven hospitals`)
+  For example, if 
+  
+  * The model contains a relationship of `person works for company` 
+  * The question text states `who does Fred work for?`
+
+  Then 
+ 
+  * This will create a matched triple since the subject `Fred` and the predicate `works for` were matched in the question, implying that the desired answer is the **object(s)** that would complete the triple.
+
+  Likewise, if the question text was `who works for IBM?` then a matched triple with the predicate `works for` and the object `IBM` will be generated, implying that the desired answer is the **subject(s)** that would complete the triple.
+
+* **Enumerated Concept** - occurs when a number (see above) and a concept occur in sequence (e.g. `53 people` or `seven hospitals`)
 
 ### Example Response
 
