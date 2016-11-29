@@ -40,6 +40,6 @@
 * [Controlled English Editor](ce-editor.mybluemix.net)
   * Tutorials 
   * Writing CE in the browser
-* [Code Mirror Editor](code-mirror.mybluemix.net)
+* [CodeMirror Editor](code-mirror.mybluemix.net)
   * Autocompletion and syntax highlighting for CE
   * Available as a [bower component](https://github.com/ce-store/code-mirror)
