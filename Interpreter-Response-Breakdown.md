@@ -158,80 +158,73 @@ An enumerated concept occurs when a [number](https://github.com/ce-store/ce-stor
 }
 ```
 
-# Example full response
+# Example multimatch response
 
 #### **POST** `/special/hudson/interpreter`
-#### Body: `is anyone married to Jane who works for IBM`
+#### Body: `does Jean know anyone with c1`
+
+This is an example from the Medicine model where nothing matches the model apart from the person `Jean` and the cancer `c1`. The question does not match any defined relationships, but the matched instances do have an instance in common. This results in a multimatch.
 
 ```
 {
   "question": {
-    "text": "is anyone married to Jane who works for IBM",
+    "text": "does Jean know anyone with c1",
     "words": [
-      "is",
+      "does",
+      "Jean",
+      "know",
       "anyone",
-      "married",
-      "to",
-      "Jane",
-      "who",
-      "works",
-      "for",
-      "IBM"
+      "with",
+      "c1"
     ]
   },
   "interpretations": [
     {
-      "confidence": 44,
-      "explanation": "The words 'is', 'anyone', 'married', 'to', 'who' were not matched",
+      "confidence": 33,
+      "explanation": "The words 'does', 'know', 'anyone', 'with' were not matched",
       "result": {
-        "properties": [
-          {
-            "phrase": "works for",
-            "start position": 6,
-            "end position": 7,
-            "entities": [
-              {
-                "_id": "person:works for:company",
-                "_concept": [
-                  "object property",
-                  "meaning",
-                  "concept",
-                  "relation concept",
-                  "property concept"
-                ],
-                "property name": "works for",
-                "domain": "person",
-                "range": "company"
-              }
-            ]
-          }
-        ],
         "instances": [
           {
-            "phrase": "jane",
-            "start position": 4,
-            "end position": 4,
+            "phrase": "jean",
+            "start position": 1,
+            "end position": 1,
             "entities": [
               {
-                "_id": "Jane",
+                "_id": "Jean",
                 "_concept": [
                   "woman",
                   "person",
+                  "patient",
                   "multimatch thing"
                 ],
-                "is married to": "James"
+                "age": "21",
+                "social security number": "ghi789",
+                "is the aunt of": [
+                  "Max",
+                  "Nellie"
+                ],
+                "presents with": "l1",
+                "is the sibling of": "David",
+                "is closely related to": [
+                  "James",
+                  "Max",
+                  "John",
+                  "Fred",
+                  "Nellie"
+                ]
               }
             ]
           },
           {
-            "phrase": "ibm",
-            "start position": 8,
-            "end position": 8,
+            "phrase": "c1",
+            "start position": 5,
+            "end position": 5,
             "entities": [
               {
-                "_id": "IBM",
+                "_id": "c1",
                 "_concept": [
-                  "company"
+                  "disease",
+                  "cancer"
                 ]
               }
             ]
@@ -239,95 +232,52 @@ An enumerated concept occurs when a [number](https://github.com/ce-store/ce-stor
         ],
         "specials": [
           {
-            "type": "matched-triple",
-            "phrase": "jane works for ibm",
-            "start position": 4,
-            "end position": 8,
-            "predicate": {
-              "phrase": "works for",
-              "start position": 6,
-              "end position": 7,
-              "entities": [
-                {
-                  "_id": "person:works for:company",
-                  "_concept": [
-                    "object property",
-                    "meaning",
-                    "concept",
-                    "relation concept",
-                    "property concept"
-                  ],
-                  "property name": "works for",
-                  "domain": "person",
-                  "range": "company"
-                }
-              ]
-            },
-            "subject instances": [
-              {
-                "phrase": "jane",
-                "start position": 4,
-                "end position": 4,
-                "entities": [
-                  {
-                    "_id": "Jane",
-                    "_concept": [
-                      "woman",
-                      "person",
-                      "multimatch thing"
-                    ],
-                    "is married to": "James"
-                  }
-                ]
-              }
-            ],
-            "object instances": [
-              {
-                "phrase": "ibm",
-                "start position": 8,
-                "end position": 8,
-                "entities": [
-                  {
-                    "_id": "IBM",
-                    "_concept": [
-                      "company"
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
             "type": "multi-match",
-            "phrase": "jane ibm",
-            "start position": 4,
-            "end position": 8,
+            "phrase": "jean c1",
+            "start position": 1,
+            "end position": 5,
             "instances": [
               {
-                "phrase": "jane",
-                "start position": 4,
-                "end position": 4,
+                "phrase": "jean",
+                "start position": 1,
+                "end position": 1,
                 "entities": [
                   {
-                    "_id": "Jane",
+                    "_id": "Jean",
                     "_concept": [
                       "woman",
                       "person",
+                      "patient",
                       "multimatch thing"
                     ],
-                    "is married to": "James"
+                    "age": "21",
+                    "social security number": "ghi789",
+                    "is the aunt of": [
+                      "Max",
+                      "Nellie"
+                    ],
+                    "presents with": "l1",
+                    "is the sibling of": "David",
+                    "is closely related to": [
+                      "James",
+                      "Max",
+                      "John",
+                      "Fred",
+                      "Nellie"
+                    ]
                   }
                 ]
               },
               {
-                "phrase": "ibm",
-                "start position": 8,
-                "end position": 8,
+                "phrase": "c1",
+                "start position": 5,
+                "end position": 5,
                 "entities": [
                   {
-                    "_id": "IBM",
+                    "_id": "c1",
                     "_concept": [
-                      "company"
+                      "disease",
+                      "cancer"
                     ]
                   }
                 ]
@@ -342,7 +292,6 @@ An enumerated concept occurs when a [number](https://github.com/ce-store/ce-stor
               ],
               "age": "49",
               "social security number": "def456",
-              "works for": "IBM",
               "is the brother of": [
                 "John",
                 "David"
@@ -350,8 +299,7 @@ An enumerated concept occurs when a [number](https://github.com/ce-store/ce-stor
               "suffers from": "c1",
               "is the sibling of": "John",
               "is the uncle of": "Jean",
-              "is closely related to": "Jean",
-              "is married to": "Jane"
+              "is closely related to": "Jean"
             }
           }
         ]
