@@ -131,7 +131,7 @@ var handleConcepts = function(concepts) {
 };
 ```
 
-To try out the example, go to the [Science Library](nis-ita.org/science-library) and try searching for things in the query bar at the bottom of the page.
+To try out the example, go to the [Science Library](http://nis-ita.org/science-library) and try searching for things in the query bar at the bottom of the page.
 
 See the full code for this answerer [here](https://github.com/ce-store/science-library/blob/master/app/scripts/services/hudson.js).
 
