@@ -20,6 +20,7 @@
 * [Configuration](https://github.com/ce-store/ce-store/wiki/Hudson-Configuration)
 * [API](https://github.com/ce-store/ce-store/wiki/Hudson-API)
 * [Interpreter Response Breakdown](https://github.com/ce-store/ce-store/wiki/Interpreter-Response-Breakdown)
+* [Writing an Answerer](https://github.com/ce-store/ce-store/wiki/Writing-an-Answerer)
 
 ## Tutorials
 
