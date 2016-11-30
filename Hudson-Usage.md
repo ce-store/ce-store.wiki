@@ -2,7 +2,7 @@ There is a separate UI to allow experimentation with Hudson APIs, as well as a r
 
 ### Hudson basic UI
 
-1. Open the ce-store engineering panel at `/ce-store/ui`
+1. Open the CE-store engineering panel at `/ce-store/ui`
 1. Click on '[Hudson]' at the top of the page to be taken to `/ce-store/hudson/`
 1. In the dropdown list select `medicine` and click load.  This loads the default Medicine model and regression test questions.  Other public models may be available in the drop down list.  You can use these too.
 1. You can now type in a question in the `Question` entry field or use the `<` and `>` links to scroll through the predefined regression test questions.
