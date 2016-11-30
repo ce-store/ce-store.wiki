@@ -464,4 +464,4 @@ This is an example from the Medicine model where the **predicate** `suffers from
 }
 ```
 
-[Back to API](https://github.com/ce-store/ce-store/wiki/Hudson-API) | [Next: Writing an Answerer](https://github.com/ce-store/ce-store/wiki/Writing-an-Answerer)
+[Back to API](https://github.com/ce-store/ce-store/wiki/Hudson-API) | [Next: Writing a Custom Answerer](https://github.com/ce-store/ce-store/wiki/Writing-a-Custom-Answerer)
