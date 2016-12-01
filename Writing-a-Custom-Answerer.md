@@ -62,12 +62,22 @@ var handleSpecials = function(specials) {
           var entity = entities[j];
           var triples = renderableTriples[entity.domain]; // renderableTriples contains a map of triples we can render as pages
 
-          // if there are subject instances found and it is a renderable triple
+          // if there are subject/object instances found and it is a renderable triple
           // then navigate to the matched page
-          if (special['subject instances'] &&
-              triples.includes(entity['property name'])) {
-            var subject = special['subject instances'][0].entities[0];
-            return goTo(entity.domain, subject._id);
+          if (triples) {
+            if (special['subject instances'] &&
+                triples[entity['property name']]) {
+              var view = triples[entity['property name']];
+              var subject = special['subject instances'][0].entities[0];
+
+              return goTo(entity.domain, subject._id, {view: view});
+            } else if (specials['object instances'] &&
+                triples[entity['property name']]) {
+              var view = triples[entity['property name']];
+              var object = special['object instances'][0].entities[0];
+
+              return goTo(entity.domain, object._id, {view: view});
+            }
           }
         }
       }
