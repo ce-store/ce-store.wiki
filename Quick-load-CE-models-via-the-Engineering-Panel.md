@@ -1,8 +1,8 @@
 The Medicine model provided with the CE-Store is easily loaded via the "Current Projects" tab within the Engineering Panel. This provides a quick way of refreshing your data in the CE-Store without having to upload files manually.
 
 To get your project into the "Current Projects" tab requires two steps:
-* [Adding files]
-* [Adding the link]
+* [Adding files](https://github.com/ce-store/ce-store/wiki/Quick-load-CE-models-via-the-Engineering-Panel#adding-files)
+* [Adding the link](https://github.com/ce-store/ce-store/wiki/Quick-load-CE-models-via-the-Engineering-Panel#adding-the-link)
 
 ## Prerequisites
 
