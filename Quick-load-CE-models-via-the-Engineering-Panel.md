@@ -1,14 +1,15 @@
 The Medicine model provided with the CE-Store is easily loaded via the "Current Projects" tab within the Engineering Panel. This provides a quick way of refreshing your data in the CE-Store without having to upload files manually.
 
 To get your project into the "Current Projects" tab requires two steps:
-* [Adding files](https://github.com/ce-store/ce-store/wiki/Quick-load-CE-models-via-the-Engineering-Panel#adding-files)
-* [Adding the link](https://github.com/ce-store/ce-store/wiki/Quick-load-CE-models-via-the-Engineering-Panel#adding-the-link)
+
+1. [Add files](https://github.com/ce-store/ce-store/wiki/Quick-load-CE-models-via-the-Engineering-Panel#add-files)
+1. [Add link](https://github.com/ce-store/ce-store/wiki/Quick-load-CE-models-via-the-Engineering-Panel#add-link)
 
 ## Prerequisites
 
 We are assuming you have a functioning CE-Store cloned from this repo and access to the code and file system.
 
-## Adding files
+## Add files
 
 1. Create a folder within `ce-store/src/main/webapp/ce` to hold your project
 1. Copy your files into this folder. 
@@ -33,7 +34,7 @@ perform load sentences from url './ce/medicine/model/med_facts.ce'.
 
    You can also use URLs beginning `/ce-store/` instead of `./`.
 
-## Adding the link
+## Add link
 
 1. Open `ce-store/src/main/webapp/ui/json/local_projects.json`
 1. Add a link to the JSON object defining your local projects
