@@ -14,6 +14,9 @@
 * [Set CE Root](https://github.com/ce-store/ce-store/wiki/Command-Syntax#set-ce-root)
 * [Run Agent](https://github.com/ce-store/ce-store/wiki/Command-Syntax#run-rule-executor-agent)
 
+## Quick load CE
+* [Load CE through the Engineering Panel](https://github.com/ce-store/ce-store/wiki/Quick-load-CE-models-via-the-Engineering-Panel)
+
 ## Hudson
 * [Summary](https://github.com/ce-store/ce-store/wiki/Hudson-Summary)
 * [Usage](https://github.com/ce-store/ce-store/wiki/Hudson-Usage)
