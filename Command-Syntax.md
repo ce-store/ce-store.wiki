@@ -16,7 +16,7 @@ Load sentences from a relative URL to add new facts to the store. The URL should
 
 The URL is relative to the server the ce-store is hosted on.
 
-`perform load sentences from url '/ce-store/ce/general/agents/agent_model.ce'.`
+`perform load sentences from url './ce/general/agents/agent_model.ce'.`
 
 ## Set CE Root
 
@@ -33,6 +33,6 @@ In the medicine model we created a rule executor agent:
 We can run this agent after we've loaded the CE defining the agent using the load sentences command.
 
 ```
-perform load sentences from url '/ce-store/ce/medicine/agents/med_agent_instances.ce'.
+perform load sentences from url './ce/medicine/agents/med_agent_instances.ce'.
 perform run the rule executor agent named 'med_rules'.
 ```
