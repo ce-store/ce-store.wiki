@@ -41,10 +41,10 @@
 
 ## Other CE Projects
 
-* [Controlled English Editor](ce-editor.mybluemix.net)
+* [Controlled English Editor](http://ce-editor.mybluemix.net)
   * Interactive Tutorial
   * Visualisation of the model
   * Write CE in the browser
-* [CodeMirror Editor](code-mirror.mybluemix.net)
+* [CodeMirror Editor](http://code-mirror.mybluemix.net)
   * Autocompletion and syntax highlighting for CE
   * Available as a [bower component](https://github.com/ce-store/code-mirror)
