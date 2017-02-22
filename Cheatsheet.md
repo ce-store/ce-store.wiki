@@ -5,6 +5,12 @@
 * [Extending an Instance](https://github.com/ce-store/ce-store/wiki/cheatsheet#extending-an-instance)
 * [Queries](https://github.com/ce-store/ce-store/wiki/cheatsheet#queries)
 * [Rules](https://github.com/ce-store/ce-store/wiki/cheatsheet#rules)
+  * [Negation](https://github.com/ce-store/ce-store/wiki/cheatsheet#negation)
+  * [Concatenation](https://github.com/ce-store/ce-store/wiki/cheatsheet#concatenation)
+  * [New Variables](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-variables)
+    * [Generate unique IDs](https://github.com/ce-store/ce-store/wiki/cheatsheet#unique-ids)
+    * [Generate IDs using other instance names](https://github.com/ce-store/ce-store/wiki/Cheatsheet/#generate-ids-using-other-instance-names)
+    * [Reference the new instance](https://github.com/ce-store/ce-store/wiki/Cheatsheet/#reference-the-new-instance)
 * [Gotchas](https://github.com/ce-store/ce-store/wiki/cheatsheet#gotchas)
 
 ## New Concept
@@ -84,11 +90,13 @@ for which V1 and V2 is it true that
 ```
 [ <RULE_NAME> ]
 if
+  ( there is a[n] <CONCEPT_NAME> named <LETTER(S)> ) and
   ( the <CONCEPT_NAME> <LETTER(S)> is a[n] <CONCEPT_NAME>) and
   ( the <CONCEPT_NAME> <LETTER(S)> has (the|no) <CONCEPT_NAME> <LETTER(S)> as <PROPERTY_NAME>) and
   ( the <CONCEPT_NAME> <LETTER(S)> <PROPERTY_NAME> (the|no) <CONCEPT_NAME> <LETTER(S)>) [and]
   ...
 then
+  ( there is a[n] <CONCEPT_NAME> named <LETTER(S)> ) and
   ( the <CONCEPT_NAME> <LETTER(S)> is a[n] <CONCEPT_NAME>) and
   ( the <CONCEPT_NAME> <LETTER(S)> has the <CONCEPT_NAME> <LETTER(S)> as <PROPERTY_NAME>) and
   ( the <CONCEPT_NAME> <LETTER(S)> <PROPERTY_NAME> the <CONCEPT_NAME> <LETTER(S)>) [and]
@@ -115,7 +123,7 @@ then
 .
 ```
 
-#### Negation
+### Negation
 
 Negation can be used in the `if` statement of a rule as follows:
 
@@ -137,7 +145,7 @@ then
 .
 ```
 
-#### Concatenation
+### Concatenation
 
 The `<>` operator allows you to concatenate instance names and text to create a new property value.
 
@@ -151,6 +159,66 @@ then
 ```
 
 In this example, if `the person John is the associate of the person Kate` then `the person John has "John associates with Kate" as description`.
+
+### New Variables
+
+* [Generate unique IDs](https://github.com/ce-store/ce-store/wiki/cheatsheet#unique-ids)
+* [Generate IDs using other instance names](https://github.com/ce-store/ce-store/wiki/Cheatsheet/#generate-ids-using-other-instance-names)
+* [Reference the new instance](https://github.com/ce-store/ce-store/wiki/Cheatsheet/#reference-the-new-instance)
+
+#### Unique IDs
+
+You may wish to create a new instance in the result of your rule (in the `then` statement). To create a new instance for each result of the rule we need to define a unique id.
+
+```
+[ Unique ID for each new instance ]
+if
+  ( there is a person named P )
+then
+  ( the wrapper ${{NEW}} has the person P as contents )
+.
+```
+
+The special token `${{NEW}}` generates a unique ID for the new `wrapper` variable. 
+
+**Gotcha:** However, this will generate a new `wrapper` instance for the same `person` each time the rule is run. For example, if `there is a person named John`, then `the wrapper 23 has the person John as contents`. If the rule was rerun later, the result would be `the wrapper 24 has the person John as contents`.
+
+#### Generate IDs using other instance names
+
+An alternative is to use another instance name within the new instance name.
+
+```
+[ Reference another instance in the new instance name ]
+if
+  ( there is a person named P )
+then
+  ( the wrapper #wrap_$P has the person P as contents )
+.
+```
+
+The special token `#wrap` treats `wrap` as a constant that will exist in each resulting instance name.
+
+The special token `$P` references the instance P and inputs the name of the `person` P into the resulting instance name.
+
+Underscores are **required** to separate special tokens, but are removed from the final instance name. For example, if `there is a person John` then the result will be `the wrapper wrapJohn has the person John as contents` for every time the rule is run. 
+
+**Gotcha:** There is currently no method of including underscores in the resulting instance name. This will be included in a future update.
+
+#### Reference the new instance
+
+To reference the new instance in a later part of the rule you can name it:
+
+```
+[ Reference the new instance ]
+if
+  ( there is a person named P )
+then
+  ( the wrapper W_#wrap_$P has the person P as contents ) and
+  ( the person P is related to the wrapper W )
+.
+```
+
+Any letters found before the first `_` character (unless they begin with `#` or `$`) will be the reference name of the instance. For example, if `there is a person named John`, then `the wrapper wrapJohn has the person John as contents` as before, but also `the person John is related to the wrapper wrapJohn`.
 
 ## Gotchas
 
