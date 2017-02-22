@@ -84,9 +84,13 @@ for which V1 and V2 is it true that
 ```
 [ <RULE_NAME> ]
 if
-  ( the <CONCEPT_NAME> <LETTER(S)> <PROPERTY_NAME> the <CONCEPT_NAME> <LETTER(S)>) [and]
+  ( the <CONCEPT_NAME> <LETTER(S)> is a[n] <CONCEPT_NAME>) and
+  ( the <CONCEPT_NAME> <LETTER(S)> has (the|no) <CONCEPT_NAME> <LETTER(S)> as <PROPERTY_NAME>) and
+  ( the <CONCEPT_NAME> <LETTER(S)> <PROPERTY_NAME> (the|no) <CONCEPT_NAME> <LETTER(S)>) [and]
   ...
 then
+  ( the <CONCEPT_NAME> <LETTER(S)> is a[n] <CONCEPT_NAME>) and
+  ( the <CONCEPT_NAME> <LETTER(S)> has the <CONCEPT_NAME> <LETTER(S)> as <PROPERTY_NAME>) and
   ( the <CONCEPT_NAME> <LETTER(S)> <PROPERTY_NAME> the <CONCEPT_NAME> <LETTER(S)>) [and]
   ...
 ```
@@ -94,11 +98,42 @@ then
 #### Example
 
 ```
+[ Age ]
+if
+  ( the person P1 has the value V as social security number )
+then
+  ( the person P2 is a registered person )
+.
+```
+
+```
 [ Associates ]
 if
   ( the person P1 is the associate of the person P2 )
 then
   ( the person P2 is the associate of the person P1 )
+.
+```
+
+#### Negation
+
+Negation can be used in the `if` statement of a rule as follows:
+
+```
+[ Value Negation ]
+if
+  ( the person P has no value V as age )
+then
+  ( the person P has the value 'unknown' as age)
+.
+```
+
+```
+[ Relation Negation ]
+if
+  ( the person P1 is the sibling of no person P2 )
+then
+  ( the person P1 is an only child )
 .
 ```
 
@@ -111,7 +146,8 @@ The `<>` operator allows you to concatenate instance names and text to create a 
 if
   ( the person P1 is the associate of the person P2 )
 then
-  ( the person P1 has P1 <> " associates with " <> P2 as description ).
+  ( the person P1 has P1 <> " associates with " <> P2 as description )
+.
 ```
 
 In this example, if `the person John is the associate of the person Kate` then `the person John has "John associates with Kate" as description`.
