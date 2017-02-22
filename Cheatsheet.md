@@ -102,6 +102,20 @@ then
 .
 ```
 
+#### Concatenation
+
+The `<>` operator allows you to concatenate instance names and text to create a new property value.
+
+```
+[ Concatenation ]
+if
+  ( the person P1 is the associate of the person P2 )
+then
+  ( the person P1 has P1 <> " associates with " <> P2 as description ).
+```
+
+In this example, if `the person John is the associate of the person Kate` then `the person John has "John associates with Kate" as description`.
+
 ## Gotchas
 
 * Single quotes (`''`) are only needed around `<INSTANCE_NAME>` when the name is **more than one** word, eg. 'John Doe'.
