@@ -9,8 +9,8 @@
   * [Concatenation](https://github.com/ce-store/ce-store/wiki/cheatsheet#concatenation)
   * [New Variables](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-variables)
     * [Generate unique IDs](https://github.com/ce-store/ce-store/wiki/cheatsheet#unique-ids)
-    * [Generate IDs using other instance names](https://github.com/ce-store/ce-store/wiki/Cheatsheet/#generate-ids-using-other-instance-names)
-    * [Reference the new instance](https://github.com/ce-store/ce-store/wiki/Cheatsheet/#reference-the-new-instance)
+    * [Generate IDs using other instance names](https://github.com/ce-store/ce-store/wiki/cheatsheet/#generate-ids-using-other-instance-names)
+    * [Reference the new instance](https://github.com/ce-store/ce-store/wiki/cheatsheet/#reference-the-new-instance)
 * [Gotchas](https://github.com/ce-store/ce-store/wiki/cheatsheet#gotchas)
 
 ## New Concept
@@ -163,8 +163,8 @@ In this example, if `the person John is the associate of the person Kate` then `
 ### New Variables
 
 * [Generate unique IDs](https://github.com/ce-store/ce-store/wiki/cheatsheet#unique-ids)
-* [Generate IDs using other instance names](https://github.com/ce-store/ce-store/wiki/Cheatsheet/#generate-ids-using-other-instance-names)
-* [Reference the new instance](https://github.com/ce-store/ce-store/wiki/Cheatsheet/#reference-the-new-instance)
+* [Generate IDs using other instance names](https://github.com/ce-store/ce-store/wiki/cheatsheet/#generate-ids-using-other-instance-names)
+* [Reference the new instance](https://github.com/ce-store/ce-store/wiki/cheatsheet/#reference-the-new-instance)
 
 #### Unique IDs
 
