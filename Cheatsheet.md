@@ -35,7 +35,7 @@ conceptualise a ~ man ~ M that
 
 ```
 there is a <CONCEPT_NAME> named '<INSTANCE_NAME>' that
-  has [the value] '<PROPERTY_VALUE>' as <PROPERTY_NAME> and
+  has ([the value] | the <CONCEPT_NAME>) '<PROPERTY_VALUE>' as <PROPERTY_NAME> and
   <PROPERTY_NAME> the <CONCEPT_NAME> '<PROPERTY_VALUE>'.
 ```
 
@@ -44,6 +44,7 @@ there is a <CONCEPT_NAME> named '<INSTANCE_NAME>' that
 ```
 there is a man named John that
   has '53' as age and
+  has the colour 'Brown' as hair colour
   is the sibling of the person Jill.
 ```
 
@@ -51,7 +52,7 @@ there is a man named John that
 
 ```
 the <CONCEPT_NAME> '<INSTANCE_NAME>'
-  has the value '<PROPERTY_VALUE>' as <PROPERTY_NAME> and
+  has ([the value] | the <CONCEPT_NAME>) '<PROPERTY_VALUE>' as <PROPERTY_NAME> and
   <PROPERTY_NAME> the <CONCEPT_NAME> '<PROPERTY_VALUE>'.
 ```
 
@@ -60,6 +61,7 @@ the <CONCEPT_NAME> '<INSTANCE_NAME>'
 ```
 the man John
   has '53' as age and
+  has the colour 'Brown' as hair colour
   is the sibling of the person Jill.
 ```
 
