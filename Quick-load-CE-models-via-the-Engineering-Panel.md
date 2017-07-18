@@ -20,7 +20,7 @@ We are assuming you have a functioning CE-Store cloned from this repo and access
 
    For example:
   
-   ```
+```
 perform reset store with starting uid '1'.
 
 -- Load the model
@@ -28,7 +28,7 @@ perform load sentences from url './ce/medicine/model/med_model.ce'.
 
 -- Load the facts
 perform load sentences from url './ce/medicine/model/med_facts.ce'.
-   ```
+```
 
    These URLs are relative to `ce-store/src/main/webapp`.
 
