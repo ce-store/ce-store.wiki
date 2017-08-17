@@ -15,7 +15,8 @@ API Paths
 
 | Name                  | Type          | Description  |
 | ---------             | ------------- | ------------ |
-| style                 | string        | Options: `summary`, `full`, `normalised`  |
+| style                 | string        | Options: `summary`, `full`, `normalised` |
+| mode                  | string        | Options: `smart`
 | steps                 | number        | How many steps to take in returning referenced instances |
 | limitRelationships    | string        | Comma seperated list of relationships to follow, eg. `location,age` |
 | referringInstances    | boolean       | Return referring instances |
@@ -92,6 +93,34 @@ Get instance identified by `id`
   "is closely related to": [...]
 }
 ```
+
+**Smart Mode Response Object**
+
+Property values are returned as the Object type they were defined as.
+
+**Example**  
+`GET /instances/Bob?mode=smart`
+```
+{
+  "_type": "instance",
+  "_style": "full",
+  "_id": "Bill",
+  ...
+  "property_values": {
+    "age": 80,
+    "adult": true
+  },
+  ...
+}
+```
+
+This is assuming `age` has been defined as an Integer and `adult` has been defined as a Boolean.
+
+These two properties will now be returned as their respective types. 
+
+*In Javascript all numbers are Doubles. However Integers, Floats and Doubles will be differentiated under the covers in the CE-Store.*
+
+This mode can be combined with different styles in the API.
 
 ### GET /instances/{id}/references
 
