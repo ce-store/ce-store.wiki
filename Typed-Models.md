@@ -55,7 +55,7 @@ Now, if we do an API call to [http://localhost:8080/ce-store/concepts/robot/inst
 
 Previously the returned JSON `property_values` arrays would always be returned as strings, but now they will be returned as JSON booleans, numbers or strings.
 
-Each of the property values are returned as arrays despite there only being one value. To have these returned as single values instead of arrays we can use [Single Value Properties]() or [Normalised Style]()
+Each of the property values are returned as arrays despite there only being one value. To have these returned as single values instead of arrays we can use [Single Value Properties](https://github.com/ce-store/ce-store/wiki/Single-Value-Properties) or [Normalised Style](https://github.com/ce-store/ce-store/wiki/Typed-Models#normalised-style-response-example)
 
 ### Normalised style response example
 
