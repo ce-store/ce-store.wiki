@@ -1,8 +1,6 @@
-# Typed Models
+Typed models let you define properties as types of `integer`, `float`, `double`, `boolean` and `string`. When queried in **Smart Mode**, these properties will be returned as their respective types instead of as Strings.
 
-Typed models let you define properties as types of `integer`, `float`, `double`, `boolean` and `string`. When queried in Smart Mode, these properties will be returned as their respective types instead of as Strings.
-
-**Worked Example**
+## Worked Example
 
 First we load the type model in. This defines the concepts `integer`, `float`, `double`, `boolean` and `string`.
 
@@ -36,6 +34,8 @@ there is a robot named C3PO that
 
 Now, if we do an API call to [http://localhost:8080/ce-store/concepts/robot/instances?mode=smart](http://localhost:8080/ce-store/concepts/robot/instances?mode=smart) we will get the following response.
 
+**You must use the query parameter `mode=smart` to get typed properties**
+
 ```
 [{
   "_type": "instance",
@@ -55,18 +55,24 @@ Now, if we do an API call to [http://localhost:8080/ce-store/concepts/robot/inst
 
 Previously the returned JSON `property_values` arrays would always be returned as strings, but now they will be returned as JSON booleans, numbers or strings.
 
-Each of the property values are returned as arrays despite there only being one value. To have these returned as single values instead of arrays we can use Single Value Properties described below.
+Each of the property values are returned as arrays despite there only being one value. To have these returned as single values instead of arrays we can use [Single Value Properties]() or [Normalised Style]()
 
-# Single Value Properties
+### Normalised style response example
 
-**TODO**
-
-```
-perform load sentences from url ‘./ce/general/model/misc_model.ce’.
-```
+Using the same model, if we query [http://localhost:8080/ce-store/concepts/robot/instances?mode=smart&style=normalised](http://localhost:8080/ce-store/concepts/robot/instances?mode=smart&style=normalised) we get the following.
 
 ```
-the property concept ‘robot:sentient:boolean’ is a single value property.
-the property concept ‘robot:evil:boolean’ is a single value property.
-the property concept ‘robot:number of languages:integer’ is a single value property.
+[{
+  "_id": "C3PO",
+  "_concept": [
+    "robot"
+  ],
+  "sentient": true,
+  "evil": false,
+  "number of languages": 6000000,
+  "speed": 10.342,
+  "measurement": 0.9564723582613947
+}]
 ```
+
+**Note** that the properties are returned as properties on the root instead of in `property_values`. The value will only be an array if there is more than one property value.
