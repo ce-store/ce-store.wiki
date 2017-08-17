@@ -15,6 +15,10 @@
 * [Set CE Root](https://github.com/ce-store/ce-store/wiki/Command-Syntax#set-ce-root)
 * [Run Agent](https://github.com/ce-store/ce-store/wiki/Command-Syntax#run-rule-executor-agent)
 
+## Smart Mode
+* [Typed Models](https://github.com/ce-store/ce-store/wiki/Typed-Models)
+* [Single Property Values](https://github.com/ce-store/ce-store/projects)
+
 ## Quick load CE
 * [Load CE through the Engineering Panel](https://github.com/ce-store/ce-store/wiki/Quick-load-CE-models-via-the-Engineering-Panel)
 
