@@ -17,7 +17,7 @@
 
 ## Smart Mode
 * [Typed Models](https://github.com/ce-store/ce-store/wiki/Typed-Models)
-* [Single Property Values](https://github.com/ce-store/ce-store/projects)
+* [Single Value Properties](https://github.com/ce-store/ce-store/wiki/Single-Value-Properties)
 
 ## Quick load CE
 * [Load CE through the Engineering Panel](https://github.com/ce-store/ce-store/wiki/Quick-load-CE-models-via-the-Engineering-Panel)
