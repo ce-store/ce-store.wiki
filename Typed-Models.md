@@ -76,3 +76,40 @@ Using the same model, if we query [http://localhost:8080/ce-store/concepts/robot
 ```
 
 **Note** that the properties are returned as properties on the root instead of in `property_values`. The value will only be an array if there is more than one property value.
+
+## Gotchas
+
+* Typed properties will be treated as their respective types under the covers in the Java code (eg. `float`, `double`, `integer`). However, in the returned JSON they will be returned as a `number`.
+
+* `float` and `double` values need to be surrounded with double quotes eg. `"10.01"` because the full stop is a special character in CE.
+
+* An `integer` passed the value of a `double` or `float` will be ignored **in smart mode**.
+
+   For example,
+   ```
+   there is a robot named R2D2 that
+     has the integer "1.1" as number of languages.
+   ```
+   results in
+   ```
+   "property_values": {
+     "number of languages": []
+   }
+   ```
+
+* A `boolean` passed the value of a non-boolean will be set to false **in smart mode**.
+
+   For example,
+   ```
+   there is a robot named BB8 that
+       has the boolean "who knows" as sentient.
+   ```
+   results in
+   ```
+   property_values": {
+     "sentient": [
+       false
+     ]
+   }
+   ```
+
