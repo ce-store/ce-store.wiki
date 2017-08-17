@@ -5,7 +5,8 @@
 * [New Concept](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-concept)
 * [New Instance](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-instance)
 * [Extending an Instance](https://github.com/ce-store/ce-store/wiki/cheatsheet#extending-an-instance)
-* [Query](https://github.com/ce-store/ce-store/wiki/cheatsheet#query)
+* [Queries](https://github.com/ce-store/ce-store/wiki/cheatsheet#queries)
+* [Rules](https://github.com/ce-store/ce-store/wiki/cheatsheet#rules)
 * [Gotchas](https://github.com/ce-store/ce-store/wiki/cheatsheet#gotchas)
 
 ## Command Syntax
