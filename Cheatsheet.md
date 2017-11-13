@@ -139,13 +139,23 @@ then
 ```
 
 ```
-[ Relation Negation ]
+[ Relation Negation in Object ]
 if
   ( the person P1 is the sibling of no person P2 )
 then
   ( the person P1 is an only child )
 .
 ```
+```
+[ Relation Negation in Subject ]
+if
+  ( no person P1 is the sibling of the person P2 )
+then
+  ( the person P2 is an only child )
+.
+```
+
+The examples above show that negation is indicated by the *no* keyword and can be applied to the subject or object in a query or rule clause.
 
 ### Concatenation
 
