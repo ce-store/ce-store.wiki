@@ -127,7 +127,7 @@ then
 
 ### Negation
 
-Negation can be used in the `if` statement of a rule as follows:
+Negation can be used in the `if` statement of a rule (or in any query clause) as follows:
 
 ```
 [ Value Negation ]
