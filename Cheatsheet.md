@@ -157,6 +157,56 @@ then
 
 The examples above show that negation is indicated by the *no* keyword and can be applied to the subject or object in a query or rule clause.
 
+### Counting and Summing
+
+Special markers can be used within CE queries (or rules) to count or sum values.  Counting will simply return a number which corresponds to the number of matches for that variable within the query, whereas summing will add all values together, which means that the values returned by that variable must be valid numeric values.  Warnings will be generated for any non-numeric values encountered, and 0 will be used for that match.
+
+In summary: Use special operators in the list of variables to be returned (or in the conclusion clauses for rules) to indicate the need for counting or summing.  Count is indicated by '#' and Sum is indicated by '@'.
+
+#### Count
+```
+[ Count Close Relations ]
+for which P1, #P2 is it true that
+  ( the person P1 is closely related to the person P2 )
+.
+```
+In this example the # character in the list of variables to be returned in the query indicates that a count should be returned rather than the default which would be the instance ID for P2.
+
+Note that the # should not be included in the clause itself because counting is done after the query is complete, and the variable value (P2) is required within the clause in order for the query to process correctly.
+
+This can also be used in a rule, for example:
+```
+[ Count and Store Close Relations ]
+if
+  ( the person P1 is closely related to the person #P2 )
+then
+  ( the person P1 has P2 as description )
+.
+```
+
+#### Sum
+```
+[ Sum Close Relation Ages ]
+for which P1 and @A is it true that
+  ( the person P1 is closely related to the person P2 ) and
+  ( the person P2 has the integer A as age )
+.
+```
+In this example the @ character in the list of variables to be returned in the query indicates that the sum of all values for the variable 'A' should be returned rather than the default which would be the instance ID for A.
+
+Note that the @ should not be included in the clause itself because counting is done after the query is complete, and the variable value (A) is required within the clause in order for the query to process correctly.
+
+This can also be used in a rule, for example:
+```
+[ Sum and Store Close Relation Ages ]
+if
+  ( the person P1 is closely related to the person P2 ) and
+  ( the person P2 has the integer A as age )
+then
+  ( the person P1 has the value @A as description )
+.
+```
+
 ### Concatenation
 
 The `<>` operator allows you to concatenate instance names and text to create a new property value.
