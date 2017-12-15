@@ -6,6 +6,7 @@
 * [Queries](https://github.com/ce-store/ce-store/wiki/cheatsheet#queries)
 * [Rules](https://github.com/ce-store/ce-store/wiki/cheatsheet#rules)
   * [Negation](https://github.com/ce-store/ce-store/wiki/cheatsheet#negation)
+  * [Counting and Summing](https://github.com/ce-store/ce-store/wiki/cheatsheet#countingAndSumming)
   * [Concatenation](https://github.com/ce-store/ce-store/wiki/cheatsheet#concatenation)
   * [New Variables](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-variables)
     * [Generate unique IDs](https://github.com/ce-store/ce-store/wiki/cheatsheet#unique-ids)
