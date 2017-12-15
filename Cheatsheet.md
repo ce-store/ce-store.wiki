@@ -5,13 +5,14 @@
 * [Extending an Instance](https://github.com/ce-store/ce-store/wiki/cheatsheet#extending-an-instance)
 * [Queries](https://github.com/ce-store/ce-store/wiki/cheatsheet#queries)
 * [Rules](https://github.com/ce-store/ce-store/wiki/cheatsheet#rules)
-  * [Negation](https://github.com/ce-store/ce-store/wiki/cheatsheet#negation)
-  * [Counting and Summing](https://github.com/ce-store/ce-store/wiki/cheatsheet#countingAndSumming)
-  * [Concatenation](https://github.com/ce-store/ce-store/wiki/cheatsheet#concatenation)
-  * [New Variables](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-variables)
-    * [Generate unique IDs](https://github.com/ce-store/ce-store/wiki/cheatsheet#unique-ids)
-    * [Generate IDs using other instance names](https://github.com/ce-store/ce-store/wiki/cheatsheet/#generate-ids-using-other-instance-names)
-    * [Reference the new instance](https://github.com/ce-store/ce-store/wiki/cheatsheet/#reference-the-new-instance)
+* [Negation](https://github.com/ce-store/ce-store/wiki/cheatsheet#negation)
+* [Counting](https://github.com/ce-store/ce-store/wiki/cheatsheet#counting)
+* [Summing](https://github.com/ce-store/ce-store/wiki/cheatsheet#summing)
+* [Concatenation](https://github.com/ce-store/ce-store/wiki/cheatsheet#concatenation)
+* [New Variables](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-variables)
+  * [Generate unique IDs](https://github.com/ce-store/ce-store/wiki/cheatsheet#unique-ids)
+  * [Generate IDs using other instance names](https://github.com/ce-store/ce-store/wiki/cheatsheet/#generate-ids-using-other-instance-names)
+  * [Reference the new instance](https://github.com/ce-store/ce-store/wiki/cheatsheet/#reference-the-new-instance)
 * [Gotchas](https://github.com/ce-store/ce-store/wiki/cheatsheet#gotchas)
 
 ## New Concept
@@ -158,13 +159,13 @@ then
 
 The examples above show that negation is indicated by the *no* keyword and can be applied to the subject or object in a query or rule clause.
 
-### Counting and Summing
+## Counting and Summing
 
 Special markers can be used within CE queries (or rules) to count or sum values.  Counting will simply return a number which corresponds to the number of matches for that variable within the query, whereas summing will add all values together, which means that the values returned by that variable must be valid numeric values.  Warnings will be generated for any non-numeric values encountered, and 0 will be used for that match.
 
 In summary: Use special operators in the list of variables to be returned (or in the conclusion clauses for rules) to indicate the need for counting or summing.  Count is indicated by '#' and Sum is indicated by '@'.
 
-#### Count
+### Counting
 ```
 [ Count Close Relations ]
 for which P1, #P2 is it true that
@@ -185,7 +186,7 @@ then
 .
 ```
 
-#### Sum
+### Summing
 ```
 [ Sum Close Relation Ages ]
 for which P1 and @A is it true that
