@@ -6,8 +6,9 @@
 * [Queries](https://github.com/ce-store/ce-store/wiki/cheatsheet#queries)
 * [Rules](https://github.com/ce-store/ce-store/wiki/cheatsheet#rules)
 * [Negation](https://github.com/ce-store/ce-store/wiki/cheatsheet#negation)
-* [Counting](https://github.com/ce-store/ce-store/wiki/cheatsheet#counting)
-* [Summing](https://github.com/ce-store/ce-store/wiki/cheatsheet#summing)
+* [Mathematical operations](https://github.com/ce-store/ce-store/wiki/cheatsheet#mathematical-operations)
+  * [Counting](https://github.com/ce-store/ce-store/wiki/cheatsheet#counting)
+  * [Summing](https://github.com/ce-store/ce-store/wiki/cheatsheet#summing)
 * [Concatenation](https://github.com/ce-store/ce-store/wiki/cheatsheet#concatenation)
 * [New Variables](https://github.com/ce-store/ce-store/wiki/cheatsheet#new-variables)
   * [Generate unique IDs](https://github.com/ce-store/ce-store/wiki/cheatsheet#unique-ids)
@@ -159,7 +160,7 @@ then
 
 The examples above show that negation is indicated by the *no* keyword and can be applied to the subject or object in a query or rule clause.
 
-## Counting and Summing
+## Mathematical Operations
 
 Special markers can be used within CE queries (or rules) to count or sum values.  Counting will simply return a number which corresponds to the number of matches for that variable within the query, whereas summing will add all values together, which means that the values returned by that variable must be valid numeric values.  Warnings will be generated for any non-numeric values encountered, and 0 will be used for that match.
 
@@ -209,7 +210,7 @@ then
 .
 ```
 
-### Concatenation
+## Concatenation
 
 The `<>` operator allows you to concatenate instance names and text to create a new property value.
 
@@ -224,13 +225,13 @@ then
 
 In this example, if `the person John is the associate of the person Kate` then `the person John has "John associates with Kate" as description`.
 
-### New Variables
+## New Variables
 
 * [Generate unique IDs](https://github.com/ce-store/ce-store/wiki/cheatsheet#unique-ids)
 * [Generate IDs using other instance names](https://github.com/ce-store/ce-store/wiki/cheatsheet/#generate-ids-using-other-instance-names)
 * [Reference the new instance](https://github.com/ce-store/ce-store/wiki/cheatsheet/#reference-the-new-instance)
 
-#### Unique IDs
+### Unique IDs
 
 You may wish to create a new instance in the result of your rule (in the `then` statement). To create a new instance for each result of the rule we need to define a unique id.
 
@@ -268,7 +269,7 @@ Underscores are **required** to separate special tokens, but are removed from th
 
 **Gotcha:** There is currently no method of including underscores in the resulting instance name. This will be included in a future update.
 
-#### Reference the new instance
+### Reference the new instance
 
 To reference the new instance in a later part of the rule you can name it:
 
