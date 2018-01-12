@@ -46,7 +46,7 @@
 
 ## Other CE Projects
 
-* [Controlled English Editor](http://ce-editor.mybluemix.net)
+* [Controlled English Editor](http://ita-ce.com:6001/)
   * Interactive Tutorial
   * Visualisation of the model
   * Write CE in the browser
