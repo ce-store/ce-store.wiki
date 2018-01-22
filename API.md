@@ -1,4 +1,4 @@
-*This page is incomplete, for a older list of APIs run the CE Store and go to* `<YOUR_SERVER>/ce-store/doc/web_apis.html`.
+This page contains some examples, the full API documentation can be found at https://ce-store.github.io/api/
 
 # Instances
 
